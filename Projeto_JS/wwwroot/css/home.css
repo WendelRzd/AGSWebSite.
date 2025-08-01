@@ -1,0 +1,125 @@
+﻿html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* Seção 1 */
+
+.hero {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+    .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    .hero .container {
+        z-index: 1;
+        position: relative;
+    }
+
+/* Seção 2 */
+
+.py-5.bg-light {
+    /* Usando padding padrão do Bootstrap, sem mudanças */
+    /* Centralização pelo container e text-center no HTML */
+}
+
+    .py-5.bg-light .col-md-4 {
+     
+        margin-bottom: 1.5rem; 
+    }
+
+    .py-5.bg-light img.mb-3 {
+        height: 170px;
+        /* Mantido inline pelo style no HTML, mas poderia estar aqui */
+    }
+
+    .py-5.bg-light h5.fw-bold {
+        font-weight: 700; /* fw-bold */
+    }
+
+.service-icon {
+    width: 50%;
+    max-width: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+    .service-icon:hover {
+        transform: scale(1.08);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+        filter: brightness(1.15) saturate(1.2);
+        cursor: pointer;
+    }
+
+/* Seção 3 */
+.py-5 {
+    padding-top: 1rem;
+    padding-bottom: 13rem;
+}
+
+    .py-5 h2.text-center {
+        margin-bottom: 3rem;
+        font-weight: 700;
+    }
+
+.card {
+    height: 100%; /* para cards da mesma altura */
+    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 0.075); /* shadow-sm */
+}
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 0.95rem; 
+}
+
+.card-footer {
+    background-color: white;
+    border: 0;
+    color: #6c757d; 
+    font-size: 0.875rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .py-5.bg-light img.mb-3 {
+        height: 60px;
+    }
+}
+
+.news {
+    background-color: #f8f9fa; /* bg-light */
+    padding: 0.7rem; /* py-5 */
+    border-radius: 0.5rem; /* rounded */
+    border: solid 1px #6c757d; /* border */
+    max-width: 98%;
+    margin: 0 auto; /* Centraliza o bloco */
+}

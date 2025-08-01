@@ -1,0 +1,127 @@
+﻿@{
+    ViewData["Title"] = "";
+}
+
+<link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+
+<!-- SEÇÃO 1 / CARROSSEL -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/Home/SeaTrade.jpg');">
+                <div class="container text-center">
+                    <h1 class="display-4 fw-bold">Woolpert Keeps Climbing</h1>
+                    <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/banner2.gif');">
+                <div class="container text-center">
+                    <h1 class="display-4 fw-bold">Innovating with AI + GIS</h1>
+                    <p class="lead">Smart mapping solutions for a better world</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/banner3.jpg');">
+                <div class="container text-center">
+                    <h1 class="display-4 fw-bold">Engineering Tomorrow</h1>
+                    <p class="lead">Celebrating 50 years of excellence</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Controles laterais -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<!-------------------------------------------------------------------------------->
+
+<!-- SEÇÃO 2 -->
+<section class="mt-5" style="background-color: #fff;">
+    <div class="container text-center">
+        <div class="row justify-content-center">
+
+            <div class="col-md-4 mb-4">
+                <img src="/img/Home/homeArchitecture.jpg" alt="Architecture" class="service-icon mb-3" />
+                
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <img src="/img/Home/homeEngineering.jpg" alt="Engineering" class="service-icon mb-3" />
+           
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <img src="/img/Home/homeGeospatial.jpg" alt="Geospatial" class="service-icon mb-3" />              
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-------------------------------------------------------------------------------->
+
+<!-- SEÇÃO 3 -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Latest News</h2>
+        <div class="row">
+ 
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="/img/Home/Feature.jpg" class="card-img-top" alt="News 1">
+                    <div class="card-body">
+                        <h5 class="card-title">New Partnership Announced</h5>
+                        <p class="card-text">Woolpert joins forces with key players to expand infrastructure initiatives globally.</p>
+                    </div>
+                    <div class="card-footer bg-white border-0 text-muted small">
+                        July 2025
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="/img/Home/Feature1.jpg" class="card-img-top" alt="News 2">
+                    <div class="card-body">
+                        <h5 class="card-title">A Guide to GIS + AI</h5>
+                        <p class="card-text">Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
+                    </div>
+                    <div class="card-footer bg-white border-0 text-muted small">
+                        June 2025
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="/img/Home/Feature2.jpg" class="card-img-top" alt="News 3">
+                    <div class="card-body">
+                        <h5 class="card-title">50 Years in the Field</h5>
+                        <p class="card-text">Celebrating five decades of engineering excellence and client partnerships across the globe.</p>
+                    </div>
+                    <div class="card-footer bg-white border-0 text-muted small">
+                        May 2025
+                    </div>
+                </div>
+            </div>
+            <a class="btn btn-light news">READ ALL NEWS</a>
+        </div>
+    </div>
+</section>

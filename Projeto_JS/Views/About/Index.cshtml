@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "";
+}
+
+<link rel="stylesheet" href="~/css/About.css" asp-append-version="true" />
+
+<div id="aboutImg" class="fade-section">
+    <partial name="_AboutImg" />
+</div>
+
+<partial name="_zNavInterna" />
+
+<div id="aboutText" class="fade-section">
+    <partial name="_AboutText" />
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const navLinks = document.querySelectorAll('.about-nav-link');
+            const imgSection = document.getElementById('aboutImg');
+            const textSection = document.getElementById('aboutText');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const section = this.getAttribute('data-section');
+
+                    // Troca ativo
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Aplica fade-out
+                    imgSection.classList.add('fade-out');
+                    textSection.classList.add('fade-out');
+
+                    setTimeout(() => {
+                        fetch(`/About/LoadSection?section=${section}&part=img`)
+                            .then(r => r.text())
+                            .then(html => {
+                                imgSection.innerHTML = html;
+                                imgSection.classList.remove('fade-out');
+                                window.dispatchEvent(new Event('resize'));
+                            });
+
+                        fetch(`/About/LoadSection?section=${section}&part=text`)
+                            .then(r => r.text())
+                            .then(html => {
+                                textSection.innerHTML = html;
+                                textSection.classList.remove('fade-out');
+                                window.dispatchEvent(new Event('resize'));
+                            });
+                    }, 400); // duração do fade
+                });
+            });
+        });
+    </script>
+}
