@@ -10,4 +10,8 @@
     <Compile Include="wwwroot\Models\ErrorViewModel.cs" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="wwwroot\css\_Layout.css" />
+  </ItemGroup>
+
 </Project>

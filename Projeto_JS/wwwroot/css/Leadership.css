@@ -1,0 +1,37 @@
+﻿.img-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 250px;       /* largura fixa */
+    height: 300px;      /* altura fixa */
+    margin: 10px;
+  }
+
+  /* Imagem cobrindo todo container */
+  .img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  /* Zoom sutil ao passar mouse */
+  .img-card:hover img {
+    transform: scale(1.05);
+  }
+
+  /* Nome com fundo semitransparente no centro */
+  .img-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.5); /* preto 50% opaco */
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-align: center;
+    padding: 10px 0;
+    user-select: none;
+  }

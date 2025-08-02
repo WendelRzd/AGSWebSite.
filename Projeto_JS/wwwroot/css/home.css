@@ -5,7 +5,6 @@
     overflow-x: hidden;
 }
 
-
 /* Seção 1 */
 
 .hero {
@@ -21,6 +20,7 @@
         position: absolute;
         inset: 0;
         background-color: rgba(0, 0, 0, 0.1);
+        z-index: 0;
     }
 
     .hero .container {
@@ -28,45 +28,23 @@
         position: relative;
     }
 
+.carousel-item {
+    transition: transform 3s ease, opacity 1s ease;
+}
+
+.carousel-buttons {
+    position: absolute;
+    bottom: 30px;
+    left: 40px;
+    z-index: 2;
+}
+
+    .carousel-buttons .btn {
+        margin: 14px;
+        width: 150px;
+    }
+
 /* Seção 2 */
-
-.py-5.bg-light {
-    /* Usando padding padrão do Bootstrap, sem mudanças */
-    /* Centralização pelo container e text-center no HTML */
-}
-
-    .py-5.bg-light .col-md-4 {
-     
-        margin-bottom: 1.5rem; 
-    }
-
-    .py-5.bg-light img.mb-3 {
-        height: 170px;
-        /* Mantido inline pelo style no HTML, mas poderia estar aqui */
-    }
-
-    .py-5.bg-light h5.fw-bold {
-        font-weight: 700; /* fw-bold */
-    }
-
-.service-icon {
-    width: 50%;
-    max-width: auto;
-    aspect-ratio: 4 / 3;
-    border-radius: 12px;
-    display: block;
-    margin: 0 auto;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
-}
-
-    .service-icon:hover {
-        transform: scale(1.08);
-        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
-        filter: brightness(1.15) saturate(1.2);
-        cursor: pointer;
-    }
-
-/* Seção 3 */
 .py-5 {
     padding-top: 1rem;
     padding-bottom: 13rem;
