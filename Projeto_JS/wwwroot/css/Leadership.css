@@ -35,3 +35,72 @@
     padding: 10px 0;
     user-select: none;
   }
+
+
+  /* ===================== MODAL =======================*/
+
+
+/* Fundo escuro reforçado */
+.modal-backdrop.show {
+    background-color: rgba(0, 0, 0, 5.85);
+}
+
+/* Modal com tamanho fixo */
+.modal-dialog.modal-xl {
+    max-width: 900px;
+    height: 00px;
+}
+
+/* Garante que o conteúdo do modal respeite o tamanho */
+.modal-content {
+    height: 80%;
+}
+
+/* Divide metade para imagem e metade para texto */
+.modal-body {
+    display: flex;
+    height: 100%;
+    padding: 0;
+}
+
+    /* Imagem ocupa metade com ajuste */
+    .modal-body .col-md-6:first-child {
+        width: 50%;
+        height: 50%;
+        overflow: hidden;
+    }
+
+
+    /* Texto também ocupa metade com rolagem se necessário */
+    .modal-body .col-md-6:last-child {
+        width: 50%;
+        height: 20%;
+        overflow-y: auto;
+        padding: 2rem;
+    }
+
+    /* Botões alinhados ao fim do conteúdo */
+    .modal-body .mt-3 {
+        margin-top: auto;
+    }
+
+/* Responsividade: empilha os blocos no mobile */
+@media (max-width: 768px) {
+    .modal-dialog.modal-xl {
+        height: auto;
+    }
+
+    .modal-body {
+        flex-direction: column;
+    }
+
+        .modal-body .col-md-6 {
+            width: 100% !important;
+            height: auto;
+        }
+
+        .modal-body img {
+            height: auto;
+        }
+}
+
