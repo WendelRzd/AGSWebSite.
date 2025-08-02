@@ -6,45 +6,96 @@
 
 <!-- SEÇÃO 1 / CARROSSEL -->
 <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
-    <div class="carousel-inner">
+  <div class="carousel-inner">
 
-        <!-- Slide 1 -->
-        <div class="carousel-item active">
-            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/Home/SeaTrade.jpg');">
-                <div class="container text-center">
-                    <h1 class="display-4 fw-bold">Woolpert Keeps Climbing</h1>
-                    <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
-                </div>
-            </div>
+
+
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
+
+        <!-- Vídeo de fundo -->
+        <video autoplay muted loop playsinline
+               class="position-absolute w-100 h-100 object-fit-cover"
+               style="top: 0; left: 0; z-index: 0;">
+          <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo em HTML5.
+        </video>
+
+        <!-- Overlay opcional -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+        <!-- Conteúdo -->
+        <div class="container text-center position-relative z-1">
+          <h1 class="display-4 fw-bold">AGS - Applied Geosciences & Coastal</h1>
+          <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
         </div>
-
-        <!-- Slide 2 -->
-        <div class="carousel-item">
-            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/banner2.gif');">
-                <div class="container text-center">
-                    <h1 class="display-4 fw-bold">Innovating with AI + GIS</h1>
-                    <p class="lead">Smart mapping solutions for a better world</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="carousel-item">
-            <div class="hero d-flex align-items-center text-white" style="background-image: url('/img/banner3.jpg');">
-                <div class="container text-center">
-                    <h1 class="display-4 fw-bold">Engineering Tomorrow</h1>
-                    <p class="lead">Celebrating 50 years of excellence</p>
-                </div>
-            </div>
-        </div>
-
+      </div>
     </div>
+
 
     <!-- Botões fixos -->
-    <div class="carousel-buttons">
-        <a href="#services" class="btn btn-primary me-2">Services</a>
-        <a href="#contact" class="btn btn-outline-light">Contact</a>
+<div class="carousel-buttons">
+    <a href="#services" class="btn btn-primary me-2">Services</a>
+    <a href="#contact" class="btn btn-outline-light">Contact</a>
+</div>
+
+
+
+
+
+
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
+
+        <!-- Vídeo de fundo -->
+        <video autoplay muted loop playsinline
+               class="position-absolute w-100 h-100 object-fit-cover"
+               style="top: 0; left: 0; z-index: 0;">
+          <source src="~/img/Home/video_desert.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo em HTML5.
+        </video>
+
+        <!-- Overlay opcional -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+        <!-- Conteúdo -->
+        <div class="container text-center position-relative z-1">
+          <h1 class="display-4 fw-bold">desert</h1>
+          <p class="lead">Geoscience that Transforms Landscapes</p>
+        </div>
+      </div>
     </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
+
+        <!-- Vídeo de fundo -->
+        <video autoplay muted loop playsinline
+               class="position-absolute w-100 h-100 object-fit-cover"
+               style="top: 0; left: 0; z-index: 0;">
+          <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo em HTML5.
+        </video>
+
+        <!-- Overlay opcional -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+        <!-- Conteúdo -->
+        <div class="container text-center position-relative z-1">
+          <h1 class="display-4 fw-bold">3</h1>
+          <p class="lead">Specialists in coastal and marine environments</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  </div>
 
     <!-- Controles laterais -->
     <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
