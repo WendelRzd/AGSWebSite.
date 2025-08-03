@@ -81,8 +81,8 @@
 
     <!-- Botões fixos -->
     <div class="carousel-buttons position-absolute bottom-0 start-0 p-4 d-flex gap-3" style="z-index: 2;">
-        <a href="#services" class="btn btn-primary me-2">Services</a>
-        <a href="#contact" class="btn btn-outline-light">Contact</a>
+        <a asp-controller="Services" asp-action="Index" class="btn btn-primary me-2">Services</a>
+        <a asp-controller="Contact" asp-action="Index" class="btn btn-outline-light">Contact</a>
     </div>
 
     <!-- Controles laterais -->
@@ -180,7 +180,7 @@
         </div>
 
         <div class="text-center mt-4">
-            <a class="btn btn-light news">READ ALL NEWS</a>
+            <a class="btn btn-light news" asp-controller="News" asp-action="Index">READ ALL NEWS</a>
         </div>
     </div>
     
