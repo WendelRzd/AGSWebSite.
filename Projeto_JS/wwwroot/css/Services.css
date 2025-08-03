@@ -110,3 +110,77 @@ body {
         box-shadow: 0 0 20px rgba(0,0,0,0.5);
         object-fit: contain;
     }
+
+
+    /* ============================================================================================= */
+
+    /* PAGE 1 */
+
+.sand-section {
+    max-width: 80%;
+    margin: 1rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #f7f9fc;   
+    gap: 20px;
+}
+
+.sand-text {
+    flex: 1 1 400px;
+    padding: 20px;
+}
+
+    .sand-text h3 {
+        font-weight: 700;
+        font-size: 1.5rem;
+        margin-bottom: 16px;
+    }
+
+    .sand-text ul {
+        list-style: disc inside;
+        padding-left: 0;
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+.sand-image {
+    flex: 1 1 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .sand-image img {
+        max-width: 100%;
+        height: auto;
+        border-left: 1px solid #999;
+        padding-left: 20px;
+    }
+
+
+.sand-button-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.sand-button {
+    padding: 10px 5%;
+    margin: 0 10px;
+    font-size: 16px;
+    background-color: #005a9c;
+    color: white;
+    border: 2px solid #005a9c;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+    .sand-button:hover {
+        background-color: white;
+        color: #005a9c;
+        border-color: #005a9c;      
+    }

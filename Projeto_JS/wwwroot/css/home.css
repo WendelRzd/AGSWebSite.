@@ -12,33 +12,6 @@
     font-style:normal;
 }
 
-/* Seção 1 */
-/*
-.hero {
-    height: 60vh;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    position: relative;
-}
-
-    .hero::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background-color: rgba(0, 0, 0, 0.1);
-        z-index: 0;
-    }
-
-    .hero .container {
-        z-index: 1;
-        position: relative;
-    }
-
-.carousel-item {
-    transition: transform 3s ease, opacity 1s ease;
-}*/
-
 html, body {
     margin: 0;
     padding: 0;
@@ -87,9 +60,35 @@ video {
     left: 0;
     z-index: 0;
 }
+
+.carousel-buttons {
+    position: absolute;
+    bottom: 40px; /* distância do fundo */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+    /* Estilo dos botões */
     .carousel-buttons .btn {
-        width: 190px;
+        width: 180px;
+        padding: 10px 20px;
+        border-radius: 30px;
+        font-weight: 500;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
     }
+
+        .carousel-buttons .btn:hover {
+            background-color: #f8f9fa;
+            color: #034863;
+            border-color: #034863;
+        }
+
 
 .carousel-control-next,
 .carousel-control-prev {
