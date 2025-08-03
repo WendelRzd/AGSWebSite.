@@ -5,6 +5,7 @@
     overflow-x: hidden;
 }
 
+<<<<<<< HEAD
 
 @font-face{
     font-family:'mont';
@@ -41,6 +42,8 @@
 }*/
 
 
+=======
+>>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
 html, body {
     margin: 0;
     padding: 0;
@@ -93,17 +96,22 @@ video {
 .carousel-buttons {
     position: absolute;
     bottom: 30px;
-    left: 40px;
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 2;
     display: flex;
+<<<<<<< HEAD
     gap: 14px;
     color: #2B2B2E;
     font-family: mont;
     font-size:3em;
+=======
+    gap: 19px;
+>>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
 }
 
     .carousel-buttons .btn {
-        width: 150px;
+        width: 190px;
     }
 
 .carousel-control-next,
@@ -117,75 +125,185 @@ video {
     height: 50%;
 }
 
-
+/* ============================================================================================================================================ */
 /* Seção 2 */
-.py-5 {
-    padding-top: 1rem;
-    padding-bottom: 13rem;
-}
 
-    .py-5 h2.text-center {
-        margin-bottom: 3rem;
-        font-weight: 700;
-    }
-
-.card {
-    height: 100%; /* para cards da mesma altura */
-    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 0.075); /* shadow-sm */
-}
-
-.card-img-top {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
-.card-body {
-    padding: 1rem;
-}
-
-.card-title {
-    font-weight: 600;
-}
-
-.card-text {
-    font-size: 0.95rem; 
-}
-
-.card-footer {
+/* ================= GRID FIXO 3x3 ================= */
+.services-grid {
     background-color: white;
-    border: 0;
-    color: #6c757d; 
-    font-size: 0.875rem;
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
+    padding: 4rem 1rem;
 }
 
-@media (max-width: 767.98px) {
-    .py-5.bg-light img.mb-3 {
-        height: 60px;
-    }
+.grid-title {
+    font-size: 2.2rem;
+    color: #034863;
+    text-align: center;
+    margin-bottom: 3rem;
 }
 
-.news {
-    background-color: #f8f9fa; /* bg-light */
-    padding: 0.7rem; /* py-5 */
-    border-radius: 0.5rem; /* rounded */
-    border: solid 1px #6c757d; /* border */
-    max-width: 98%;
-    margin: 0 auto; /* Centraliza o bloco */
+/* FORÇA 3 COLUNAS FIXAS EM TODA TELA */
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+    align-items: center;
 }
 
-
-video {
-    position: absolute;
+/* ================= ITEM ================= */
+.grid-item {
+    text-align: center;
+    text-decoration: none;
+    padding: 1.5rem;
+    border: 1px solid #d0e1f3;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #f9fcff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    top: 0;
-    left: 0;
-    z-index: 0;
 }
 
+<<<<<<< HEAD
+=======
+    .grid-item img {
+        width: 60px;
+        height: 60px;
+        object-fit: contain;
+        margin-bottom: 1rem;
+    }
+
+    .grid-item p {
+        font-weight: 600;
+        color: #034863;
+        font-size: 1rem;
+        line-height: 1.3;
+        padding: 0 0.5rem;
+    }
+
+    /* ================= HOVER ================= */
+    .grid-item:hover {
+        background-color: #e8f4fc;
+        border-color: #0277bc;
+        transform: translateY(-4px);
+        box-shadow: 0 8px 16px rgba(0, 123, 255, 0.1);
+    }
+
+/* ========== BLOQUEIA O RESPONSIVO AUTOMÁTICO ========== */
+@media (max-width: 991px) {
+    .grid-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================================================================================================================ */
+/* Seção 3 */
+
+/* ===================== SECTION PADDING ===================== */
+.latest-news-section {
+    padding-top: 2rem;
+    padding-bottom: 6rem;
+    background-color: white;
+}
+
+/* ===================== CARD WRAPPER ===================== */
+.news-card {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+    .news-card:hover {
+        transform: scale(1.01);
+    }
+
+    /* ===================== BACKGROUND IMAGE ===================== */
+    .news-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+/* ===================== OVERLAY CONTENT ===================== */
+.news-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 2rem;
+    width: 100%;
+    color: white;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    transition: background 0.3s ease;
+}
+
+    .news-overlay h5 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .news-overlay p {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+        max-width: 600px;
+    }
+
+    .news-overlay span {
+        font-size: 0.875rem;
+        opacity: 0.9;
+    }
+
+/* ===================== BUTTON ===================== */
+.news {
+    background-color: #ffffff;
+    padding: 0.7rem 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #6c757d;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+    .news:hover {
+        background-color: #e3e6ea;
+        border-color: #495057;
+        color: #034863;
+    }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    .news-card {
+        height: 300px;
+    }
+
+    .news-overlay {
+        padding: 1rem;
+    }
+
+        .news-overlay h5 {
+            font-size: 1.3rem;
+        }
+
+        .news-overlay p {
+            font-size: 0.95rem;
+        }
+}
+>>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
 
 

@@ -19,9 +19,6 @@ namespace Projeto_JS.Controllers
                 ("Leadership", "img") => "_LeadershipImg",
                 ("Leadership", "text") => "_LeadershipText",
 
-                ("History", "img") => "_HistoryImg",
-                ("History", "text") => "_HistoryText",
-
                 ("Locations", "img") => "_LocationsImg",
                 ("Locations", "text") => "_LocationsText",
                 _ => null
