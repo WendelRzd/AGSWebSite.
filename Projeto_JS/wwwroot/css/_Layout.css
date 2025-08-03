@@ -31,6 +31,9 @@
         .nav-item .nav-link:hover::after {
             transform: scaleX(1);
         }
+.navbar {
+    background-color: white;
+}
 
 
 /* ---------------- Botão Voltar ao Topo ---------------- */

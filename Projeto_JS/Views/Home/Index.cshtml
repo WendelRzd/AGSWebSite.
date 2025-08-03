@@ -6,97 +6,87 @@
 
 <!-- SEÇÃO 1 / CARROSSEL -->
 <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
-  <div class="carousel-inner">
+    <div class="carousel-inner">
 
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
 
+                <!-- Vídeo de fundo -->
+                <video autoplay muted loop playsinline
+                       class="position-absolute w-100 h-100 object-fit-cover"
+                       style="top: 0; left: 0; z-index: 0;">
+                    <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo em HTML5.
+                </video>
 
+                <!-- Overlay opcional -->
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
 
-    <!-- Slide 1 -->
-    <div class="carousel-item active">
-      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
-
-        <!-- Vídeo de fundo -->
-        <video autoplay muted loop playsinline
-               class="position-absolute w-100 h-100 object-fit-cover"
-               style="top: 0; left: 0; z-index: 0;">
-          <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo em HTML5.
-        </video>
-
-        <!-- Overlay opcional -->
-        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
-
-        <!-- Conteúdo -->
-        <div class="container text-center position-relative z-1">
-          <h1 class="display-4 fw-bold">AGS - Applied Geosciences & Coastal</h1>
-          <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
+                <!-- Conteúdo -->
+                <div class="container text-center position-relative z-1">
+                    <h1 class="display-4 fw-bold">AGS - Applied Geosciences & Coastal</h1>
+                    <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
+                </div>
+            </div>
         </div>
-      </div>
+        <!-- Botões fixos -->
+        <div class="carousel-buttons">
+            <a href="#services" class="btn btn-primary me-2">Services</a>
+            <a href="#contact" class="btn btn-outline-light">Contact</a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
+
+                <!-- Vídeo de fundo -->
+                <video autoplay muted loop playsinline
+                       class="position-absolute w-100 h-100 object-fit-cover"
+                       style="top: 0; left: 0; z-index: 0;">
+                    <source src="~/img/Home/video_desert.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo em HTML5.
+                </video>
+
+                <!-- Overlay opcional -->
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                <!-- Conteúdo -->
+                <div class="container text-center position-relative z-1">
+                    <h1 class="display-4 fw-bold">desert</h1>
+                    <p class="lead">Geoscience that Transforms Landscapes</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
+
+                <!-- Vídeo de fundo -->
+                <video autoplay muted loop playsinline
+                       class="position-absolute w-100 h-100 object-fit-cover"
+                       style="top: 0; left: 0; z-index: 0;">
+                    <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo em HTML5.
+                </video>
+
+                <!-- Overlay opcional -->
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                <!-- Conteúdo -->
+                <div class="container text-center position-relative z-1">
+                    <h1 class="display-4 fw-bold">3</h1>
+                    <p class="lead">Specialists in coastal and marine environments</p>
+                </div>
+            </div>
+        </div>
+
     </div>
 
-
-    <!-- Botões fixos -->
-<div class="carousel-buttons">
-    <a href="#services" class="btn btn-primary me-2">Services</a>
-    <a href="#contact" class="btn btn-outline-light">Contact</a>
 </div>
 
-
-
-
-
-
-
-    <!-- Slide 2 -->
-    <div class="carousel-item">
-      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
-
-        <!-- Vídeo de fundo -->
-        <video autoplay muted loop playsinline
-               class="position-absolute w-100 h-100 object-fit-cover"
-               style="top: 0; left: 0; z-index: 0;">
-          <source src="~/img/Home/video_desert.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo em HTML5.
-        </video>
-
-        <!-- Overlay opcional -->
-        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
-
-        <!-- Conteúdo -->
-        <div class="container text-center position-relative z-1">
-          <h1 class="display-4 fw-bold">desert</h1>
-          <p class="lead">Geoscience that Transforms Landscapes</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Slide 3 -->
-    <div class="carousel-item">
-      <div class="hero d-flex align-items-center justify-content-center text-white position-relative" style="height: 60vh;">
-
-        <!-- Vídeo de fundo -->
-        <video autoplay muted loop playsinline
-               class="position-absolute w-100 h-100 object-fit-cover"
-               style="top: 0; left: 0; z-index: 0;">
-          <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
-          Seu navegador não suporta vídeo em HTML5.
-        </video>
-
-        <!-- Overlay opcional -->
-        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
-
-        <!-- Conteúdo -->
-        <div class="container text-center position-relative z-1">
-          <h1 class="display-4 fw-bold">3</h1>
-          <p class="lead">Specialists in coastal and marine environments</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  </div>
-
+<div>
     <!-- Controles laterais -->
     <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -109,52 +99,91 @@
 </div>
 
 <!-------------------------------------------------------------------------------->
-
 <!-- SEÇÃO 2 -->
-<section class="py-5">
+
+<section class="services-grid py-5">
+    <div class="container">
+        <h2 class="grid-title text-center mb-5">Our Services</h2>
+        <div class="grid-wrapper">
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/sand.png" alt="Sand" />
+                <p>Sand Resource & Sediment Investigations</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/seafloor.png" alt="Seafloor" />
+                <p>Seafloor & Harbor‑Bottom Mapping</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/beach.png" alt="Beach" />
+                <p>Beach & Shoreline Monitoring</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/project.png" alt="Project" />
+                <p>Project Management</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/geotech.png" alt="Geotech" />
+                <p>Geophysical & Geotechnical Surveys</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/geo.png" alt="Geo Corridor" />
+                <p>Geohazard & Utility Corridor Assessments</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/port.png" alt="Port" />
+                <p>Navigation Channel & Port Support</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/regulatory.png" alt="Environmental" />
+                <p>Regulatory & Environmental Support</p>
+            </a>
+
+            <a href="#" class="grid-item">
+                <img src="/img/icons/gis.png" alt="GIS" />
+                <p>GIS & DATA Management</p>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+<!-------------------------------------------------------------------------------->
+<!-- SEÇÃO 3 -->
+
+<section class="py-5 latest-news-section">
     <div class="container">
         <h2 class="text-center mb-5 fw-bold">Latest News</h2>
-        <div class="row">
- 
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="/img/Home/Feature.jpg" class="card-img-top" alt="News 1">
-                    <div class="card-body">
-                        <h5 class="card-title">New Partnership Announced</h5>
-                        <p class="card-text">Woolpert joins forces with key players to expand infrastructure initiatives globally.</p>
-                    </div>
-                    <div class="card-footer bg-white border-0 text-muted small">
-                        July 2025
-                    </div>
-                </div>
-            </div>
 
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="/img/Home/Feature1.jpg" class="card-img-top" alt="News 2">
-                    <div class="card-body">
-                        <h5 class="card-title">A Guide to GIS + AI</h5>
-                        <p class="card-text">Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
-                    </div>
-                    <div class="card-footer bg-white border-0 text-muted small">
-                        June 2025
-                    </div>
-                </div>
+        <div class="news-card mb-4">
+            <img src="/img/Home/Feature.jpg" alt="News 1">
+            <div class="news-overlay">
+                <h5>New Partnership Announced</h5>
+                <p>Woolpert joins forces with key players to expand infrastructure initiatives globally.</p>
+                <span>July 2025</span>
             </div>
+        </div>
 
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 shadow-sm">
-                    <img src="/img/Home/Feature2.jpg" class="card-img-top" alt="News 3">
-                    <div class="card-body">
-                        <h5 class="card-title">50 Years in the Field</h5>
-                        <p class="card-text">Celebrating five decades of engineering excellence and client partnerships across the globe.</p>
-                    </div>
-                    <div class="card-footer bg-white border-0 text-muted small">
-                        May 2025
-                    </div>
-                </div>
+        <div class="news-card mb-4">
+            <img src="/img/Home/Feature1.jpg" alt="News 2">
+            <div class="news-overlay">
+                <h5>A Guide to GIS + AI</h5>
+                <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
+                <span>June 2025</span>
             </div>
+        </div>
+
+        <div class="text-center mt-4">
             <a class="btn btn-light news">READ ALL NEWS</a>
         </div>
     </div>
 </section>
+
