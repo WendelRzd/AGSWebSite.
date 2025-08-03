@@ -1,24 +1,47 @@
-﻿@model Contact
+﻿@using Projeto_JS.wwwroot.Models
+@model Contact
+
+@{
+    ViewData["Title"] = "Contact";
+}
 
 @if (TempData["Success"] != null)
 {
-    <div class="alert alert-success">
+    <style>
+        .alert {
+            position: fixed;
+            top: 90px; 
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1100; 
+            width: auto; 
+            max-width: 600px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
         @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
 }
 
-<form asp-action="Send" method="post">
+<form asp-action="Send" method="post" novalidate>
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
     <div class="container" style="margin-top: 85px">
-        <h2 class="mb-3">Contact Us</h2>
+        <h2 class="mb-4">Contact Us</h2>
 
         <div class="row">
             <div class="col-md-6 mb-3">
-                <label>First Name*</label>
+                <label>First Name *</label>
                 <input asp-for="FirstName" class="form-control" />
+                <span asp-validation-for="FirstName" class="text-danger"></span>
             </div>
             <div class="col-md-6 mb-3">
-                <label>Last Name*</label>
+                <label>Last Name *</label>
                 <input asp-for="LastName" class="form-control" />
+                <span asp-validation-for="LastName" class="text-danger"></span>
             </div>
         </div>
 
@@ -35,12 +58,14 @@
 
         <div class="row">
             <div class="col-md-6 mb-3">
-                <label>Phone*</label>
+                <label>Phone *</label>
                 <input asp-for="Phone" class="form-control" />
+                <span asp-validation-for="Phone" class="text-danger"></span>
             </div>
             <div class="col-md-6 mb-3">
-                <label>Email Address*</label>
+                <label>Email Address *</label>
                 <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
             </div>
         </div>
 
@@ -48,6 +73,7 @@
             <label>Address 1</label>
             <input asp-for="Address1" class="form-control" />
         </div>
+
         <div class="mb-3">
             <label>Address 2</label>
             <input asp-for="Address2" class="form-control" />
@@ -59,46 +85,29 @@
                 <input asp-for="City" class="form-control" />
             </div>
             <div class="col-md-6 mb-3">
-                <label>Location*</label>
+                <label>Location *</label>
                 <select asp-for="Location" class="form-select">
+                    <option value="">-- Select --</option>
                     <option>USA</option>
                     <option>Australia</option>
                     <option>Europe</option>
                     <option>Middle East</option>
                 </select>
+                <span asp-validation-for="Location" class="text-danger"></span>
             </div>
-        </div>
-
-        <div class="mb-3">
-            <label>I Am Interested In*</label>
-            <select asp-for="Interests" class="form-select" multiple>
-                <option>About Woolpert</option>
-                <option>Geospatial Services</option>
-                <option>Engineering</option>
-                <option>Survey</option>
-                <option>Other</option>
-            </select>
-        </div>
+        </div>      
 
         <div class="mb-3">
             <label>Comments</label>
             <textarea asp-for="Comments" class="form-control" rows="5"></textarea>
         </div>
 
-        <div class="mb-3">
-            <button type="submit" class="btn btn-primary">Submit</button>
+        <div class="mb-3 text-center">
+            <button type="submit" class="btn btn-primary px-5">Submit</button>
         </div>
     </div>
 </form>
 
-@if (!ViewData.ModelState.IsValid)
-{
-    <div class="alert alert-danger">
-        <ul>
-            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
-            {
-                <li>@error.ErrorMessage</li>
-            }
-        </ul>
-    </div>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
 }

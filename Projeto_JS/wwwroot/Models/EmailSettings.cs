@@ -1,4 +1,4 @@
-﻿namespace Projeto_JS.Models
+﻿namespace Projeto_JS.wwwroot.Models
 {
     public class EmailSettings
     {

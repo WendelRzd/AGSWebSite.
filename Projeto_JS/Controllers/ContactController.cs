@@ -1,26 +1,32 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using Projeto_JS.Models;
+using Projeto_JS.Repository;
+using Projeto_JS.wwwroot.Models;
 using System.Net.Mail;
 using System.Text;
 
 public class ContactController : Controller
 {
     private readonly EmailSettings _emailSettings;
+    private readonly IEmailSender _emailSender;
 
-    public ContactController(IOptions<EmailSettings> emailSettings)
+
+    public ContactController(IOptions<EmailSettings> emailSettings, IEmailSender emailSender)
     {
         _emailSettings = emailSettings.Value;
+        _emailSender = emailSender;
     }
 
     [HttpGet]
     public IActionResult Index()
     {
-        return View(new Contact());
+        var msg = TempData["Success"];
+        ViewBag.Message = msg;
+        return View();
     }
 
     [HttpPost]
-    public IActionResult Send(Contact model)
+    public async Task<IActionResult> Send(Contact model)
     {
         if (!ModelState.IsValid)
             return View("Index", model);
@@ -36,24 +42,13 @@ public class ContactController : Controller
         body.AppendLine($"<strong>Address 2:</strong> {model.Address2}<br>");
         body.AppendLine($"<strong>City:</strong> {model.City}<br>");
         body.AppendLine($"<strong>Location:</strong> {model.Location}<br>");
-        body.AppendLine($"<strong>Interests:</strong> {string.Join(", ", model.Interests)}<br>");
         body.AppendLine($"<strong>Comments:</strong><br>{model.Comments}");
 
-        var message = new MailMessage();
-        message.To.Add(_emailSettings.SenderEmail); // seu email aqui
-        message.Subject = "New Contact Form Submission";
-        message.Body = body.ToString();
-        message.IsBodyHtml = true;
-
-        message.From = new MailAddress(_emailSettings.SenderEmail, _emailSettings.SenderName);
-
-        using (var smtp = new SmtpClient(_emailSettings.SmtpServer, _emailSettings.SmtpPort))
-        {
-            smtp.Credentials = new System.Net.NetworkCredential(_emailSettings.Username, _emailSettings.Password);
-            smtp.EnableSsl = _emailSettings.EnableSsl;
-
-            smtp.Send(message);
-        }
+        await _emailSender.SendEmailAsync(
+    _emailSettings.SenderEmail,                    // Para quem vai o e-mail
+    "New Contact Form Submission",                 // Assunto
+    body.ToString()                                // Corpo HTML
+);
 
         TempData["Success"] = "Thank you! Your message has been sent.";
         return RedirectToAction("Index");

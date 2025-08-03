@@ -7,6 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="wwwroot\Models\Contact.cs" />
+    <Compile Include="wwwroot\Models\EmailSettings.cs" />
     <Compile Include="wwwroot\Models\ErrorViewModel.cs" />
   </ItemGroup>
 

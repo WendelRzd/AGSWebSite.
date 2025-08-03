@@ -1,7 +1,7 @@
 ﻿// EmailSender.cs
 using Microsoft.Extensions.Options;
-using Projeto_JS.Models;
 using Projeto_JS.Repository;
+using Projeto_JS.wwwroot.Models;
 using System.Net;
 using System.Net.Mail;
 

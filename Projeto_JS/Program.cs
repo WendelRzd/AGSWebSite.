@@ -1,5 +1,5 @@
-using Projeto_JS.Models;
 using Projeto_JS.Repository;
+using Projeto_JS.wwwroot.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Projeto_JS.Models
+namespace Projeto_JS.wwwroot.Models
 {
     public class Contact
     {
@@ -27,9 +27,6 @@ namespace Projeto_JS.Models
 
         [Required]
         public string Location { get; set; }
-
-        [Required]
-        public List<string> Interests { get; set; } = new List<string>();
 
         public string Comments { get; set; }
     }
