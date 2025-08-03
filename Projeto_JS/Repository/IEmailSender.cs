@@ -1,0 +1,7 @@
+﻿namespace Projeto_JS.Repository
+{
+    public interface IEmailSender
+    {
+        Task SendEmailAsync(string toEmail, string subject, string htmlMessage);
+    }
+}

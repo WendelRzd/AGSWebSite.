@@ -1,10 +1,18 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Options;
 using Projeto_JS.Models;
 using System.Net.Mail;
 using System.Text;
 
 public class ContactController : Controller
 {
+    private readonly EmailSettings _emailSettings;
+
+    public ContactController(IOptions<EmailSettings> emailSettings)
+    {
+        _emailSettings = emailSettings.Value;
+    }
+
     [HttpGet]
     public IActionResult Index()
     {
@@ -32,18 +40,17 @@ public class ContactController : Controller
         body.AppendLine($"<strong>Comments:</strong><br>{model.Comments}");
 
         var message = new MailMessage();
-        message.To.Add("your@email.com");
+        message.To.Add(_emailSettings.SenderEmail); // seu email aqui
         message.Subject = "New Contact Form Submission";
         message.Body = body.ToString();
         message.IsBodyHtml = true;
 
-        message.From = new MailAddress("no-reply@yourdomain.com");
+        message.From = new MailAddress(_emailSettings.SenderEmail, _emailSettings.SenderName);
 
-        using (var smtp = new SmtpClient("smtp.yourserver.com"))
+        using (var smtp = new SmtpClient(_emailSettings.SmtpServer, _emailSettings.SmtpPort))
         {
-            smtp.Port = 587;
-            smtp.Credentials = new System.Net.NetworkCredential("yourUser", "yourPassword");
-            smtp.EnableSsl = true;
+            smtp.Credentials = new System.Net.NetworkCredential(_emailSettings.Username, _emailSettings.Password);
+            smtp.EnableSsl = _emailSettings.EnableSsl;
 
             smtp.Send(message);
         }

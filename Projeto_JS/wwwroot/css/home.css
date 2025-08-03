@@ -5,8 +5,6 @@
     overflow-x: hidden;
 }
 
-<<<<<<< HEAD
-
 @font-face{
     font-family:'mont';
     src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
@@ -41,9 +39,6 @@
     transition: transform 3s ease, opacity 1s ease;
 }*/
 
-
-=======
->>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
 html, body {
     margin: 0;
     padding: 0;
@@ -92,24 +87,6 @@ video {
     left: 0;
     z-index: 0;
 }
-
-.carousel-buttons {
-    position: absolute;
-    bottom: 30px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 2;
-    display: flex;
-<<<<<<< HEAD
-    gap: 14px;
-    color: #2B2B2E;
-    font-family: mont;
-    font-size:3em;
-=======
-    gap: 19px;
->>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
-}
-
     .carousel-buttons .btn {
         width: 190px;
     }
@@ -164,8 +141,6 @@ video {
     height: 100%;
 }
 
-<<<<<<< HEAD
-=======
     .grid-item img {
         width: 60px;
         height: 60px;
@@ -304,6 +279,5 @@ video {
             font-size: 0.95rem;
         }
 }
->>>>>>> edbc1fa547273e565ded5547b6c4c4ff1ba3a0e1
 
 
