@@ -29,7 +29,7 @@
 
     /* ✅ Estado ativo */
     .nav-item .nav-link.active {
-        background-color: rgba(0, 0, 0, 1.15); /* Mesmo estilo do hover, levemente mais forte */
+        background-color: #034863; /* Mesmo estilo do hover, levemente mais forte */
         border-bottom: 2px solid #034863;
         color: #034863;
     }
