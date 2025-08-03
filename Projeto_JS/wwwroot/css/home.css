@@ -5,6 +5,14 @@
     overflow-x: hidden;
 }
 
+
+@font-face{
+    font-family:'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style:normal;
+}
+
 /* Seção 1 */
 /*
 .hero {
@@ -38,6 +46,11 @@ html, body {
     padding: 0;
     width: 100%;
     overflow-x: hidden;
+    font-family:mont;
+}
+
+h1{
+    font-family:mont;
 }
 
 /* Hero / Carrossel */
@@ -51,6 +64,7 @@ html, body {
     align-items: center;
     justify-content: center;
     text-align: center;
+    font-family:mont;
 }
 
     .hero::before {
@@ -83,6 +97,9 @@ video {
     z-index: 2;
     display: flex;
     gap: 14px;
+    color: #2B2B2E;
+    font-family: mont;
+    font-size:3em;
 }
 
     .carousel-buttons .btn {
@@ -169,4 +186,6 @@ video {
     left: 0;
     z-index: 0;
 }
+
+
 
