@@ -187,47 +187,46 @@
             <a class="btn btn-light news" asp-controller="News" asp-action="Index">READ ALL NEWS</a>
         </div>
     </div>
+</section>
+
+<script>
+    window.difyChatbotConfig = {
+     token: '4Q4zo52cQgXHOaM9',
+     systemVariables: {
+       // user_id: 'YOU CAN DEFINE USER ID HERE',
+       // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+     },
+     userVariables: {
+       // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+       // name: 'YOU CAN DEFINE USER NAME HERE',
+     },
+    }
+</script>
+<script src="https://udify.app/embed.min.js"
+        id="4Q4zo52cQgXHOaM9"
+        defer>
+</script>
 
 
 <script>
- window.difyChatbotConfig = {
-  token: '4Q4zo52cQgXHOaM9',
-  systemVariables: {
-    // user_id: 'YOU CAN DEFINE USER ID HERE',
-    // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
-  },
-  userVariables: {
-    // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
-    // name: 'YOU CAN DEFINE USER NAME HERE',
-  },
- }
+    setTimeout(() => {
+        const splash = document.getElementById('splash');
+        splash.classList.add('fade-out');
+        setTimeout(() => splash.remove(), 500); // tempo da transição fade
+    }, 2500); // tempo de exibição do GIF em milissegundos
 </script>
-<script
- src="https://udify.app/embed.min.js"
- id="4Q4zo52cQgXHOaM9"
- defer>
-</script>
-<<<<<<< HEAD
 
-    <script>
-        setTimeout(() => {
-            const splash = document.getElementById('splash');
-            splash.classList.add('fade-out');
-            setTimeout(() => splash.remove(), 500); // tempo da transição fade
-        }, 2500); // tempo de exibição do GIF em milissegundos
-    </script>
 
-=======
->>>>>>> 67fccb55fb84fe0c9bbb5578772c4a7ebb081afb
 <style>
-  #dify-chatbot-bubble-button {
-    background-color: #1C64F2 !important;
-  }
-  #dify-chatbot-bubble-window {
-    width: 24rem !important;
-    height: 40rem !important;
-  }
+    #dify-chatbot-bubble-button {
+        background-color: #1C64F2 !important;
+    }
+
+    #dify-chatbot-bubble-window {
+        width: 24rem !important;
+        height: 40rem !important;
+    }
 </style>
 
-</section>
+
 
