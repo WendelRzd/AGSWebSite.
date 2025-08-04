@@ -4,6 +4,10 @@
 
 <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
 
+<div id="splash" style="position: fixed; z-index: 999999; width: 100vw; height: 100vh; background: black;">
+    <img src="~/img/Home/abertura.gif" id="splashImage" style="width: 100%; height: 100%; object-fit: cover;" />
+</div>
+
 <!-- SEÇÃO 1 / CARROSSEL -->
 <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
     <div class="carousel-inner">
@@ -62,7 +66,7 @@
                 <video autoplay muted loop playsinline
                        class="position-absolute w-100 h-100 object-fit-cover"
                        style="top: 0; left: 0; z-index: 0;">
-                    <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
+                    <source src="~/img/Home/video_floresta.mp4" type="video/mp4">
                     Seu navegador não suporta vídeo em HTML5.
                 </video>
 
@@ -162,16 +166,16 @@
         <h2 class="text-center mb-5 fw-bold">Latest News</h2>
 
         <div class="news-card mb-4">
-            <img src="/img/Home/Feature.jpg" alt="News 1">
+            <img src="/img/Home/negocio.jpg" alt="News 1">
             <div class="news-overlay">
                 <h5>New Partnership Announced</h5>
-                <p>Woolpert joins forces with key players to expand infrastructure initiatives globally.</p>
+                <p>AGS joins forces with key players to expand infrastructure initiatives globally.</p>
                 <span>July 2025</span>
             </div>
         </div>
 
         <div class="news-card mb-4">
-            <img src="/img/Home/Feature1.jpg" alt="News 2">
+            <img src="/img/Home/IA.jpg" alt="News 2">
             <div class="news-overlay">
                 <h5>A Guide to GIS + AI</h5>
                 <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
@@ -183,6 +187,44 @@
             <a class="btn btn-light news" asp-controller="News" asp-action="Index">READ ALL NEWS</a>
         </div>
     </div>
-    
+
+
+<script>
+ window.difyChatbotConfig = {
+  token: '4Q4zo52cQgXHOaM9',
+  systemVariables: {
+    // user_id: 'YOU CAN DEFINE USER ID HERE',
+    // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+  },
+  userVariables: {
+    // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+    // name: 'YOU CAN DEFINE USER NAME HERE',
+  },
+ }
+</script>
+<script
+ src="https://udify.app/embed.min.js"
+ id="4Q4zo52cQgXHOaM9"
+ defer>
+</script>
+
+    <script>
+        setTimeout(() => {
+            const splash = document.getElementById('splash');
+            splash.classList.add('fade-out');
+            setTimeout(() => splash.remove(), 500); // tempo da transição fade
+        }, 2500); // tempo de exibição do GIF em milissegundos
+    </script>
+
+<style>
+  #dify-chatbot-bubble-button {
+    background-color: #1C64F2 !important;
+  }
+  #dify-chatbot-bubble-window {
+    width: 24rem !important;
+    height: 40rem !important;
+  }
+</style>
+
 </section>
 
