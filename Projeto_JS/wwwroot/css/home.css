@@ -71,20 +71,23 @@ video {
     gap: 1rem;
     justify-content: center;
     align-items: center;
+    
 }
 
     /* Estilo dos botões */
     .carousel-buttons .btn {
         width: 180px;
         padding: 10px 20px;
-        border-radius: 30px;
+        border-radius: 15px;
         font-weight: 500;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         transition: all 0.3s ease;
+        background-color: #2B2B2E;
+        border-color:white
     }
 
         .carousel-buttons .btn:hover {
-            background-color: #f8f9fa;
+            background-color: white;
             color: #034863;
             border-color: #034863;
         }
@@ -93,7 +96,7 @@ video {
 .carousel-control-next,
 .carousel-control-prev {
     position: absolute; /* Garante que os botões sejam posicionados relativamente ao slide */
-    top: 35%; /* Move para o meio vertical */
+    top: 50%; /* Move para o meio vertical */
     transform: translateY(-50%);
     bottom: unset; /* Remove qualquer valor que possa estar conflitando */
     z-index: 2; /* Garante que fiquem sobre o conteúdo */
@@ -278,5 +281,6 @@ video {
             font-size: 0.95rem;
         }
 }
+
 
 
