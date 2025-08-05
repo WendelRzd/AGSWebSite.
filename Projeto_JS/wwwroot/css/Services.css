@@ -1,186 +1,57 @@
-﻿/* ===================== RESET ===================== */
-body {
-    font-family: 'Segoe UI', sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding-top: 90px; /* Compensa a navbar fixa */
-    background: #f7f9fc;
+﻿.services-section {
+    margin-top: 45px; /* Ajuste conforme a altura real da navbar */
+    padding: 60px 20px;
+    background-color: #fff;
 }
 
-/* ===================== TEXTO ===================== */
-
-    .services-section h2 {
-        font-size: 2rem;
-        margin-bottom: 1rem;
-        color: #034863;
-    }
-    .services-section p {
-        font-size: 1.15rem;
-        color: #607d8b;
-        margin-bottom: 2rem;
-    }
-
-
-/* ===================== LISTA DE SERVIÇOS ===================== */
-.service-list {
-    list-style: none;
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-    .service-list li {
-        margin-bottom: 1rem;
-        margin-left:-30px;
-    }
-
-    .service-list a {
-        font-weight: 600;
-        text-decoration: none;
-        color: #034863;
-        font-size: 1.75rem;
-    }
-
-        .service-list a:hover {
-            color: #0277bc;
-            background-color: rgb(128, 128, 128, 0.15)
-        }
-
-    .service-list span {
-        display: block;
-        font-size: 1.2rem;
-        color: #607d8b;
-    }
-
-/* ===================== IMAGE ===================== */
-
-.image-shape {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
 }
 
-    .image-shape img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-    }
-
-/* Fallback para navegadores sem suporte ao clip-path path() */
-@supports not (clip-path: path("")) {
-    .geo-shape img {
-        clip-path: ellipse(50% 50% at 50% 50%);
-    }
+.section-subtitle,
+.section-description {
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-/* ===================== RESPONSIVO ===================== */
-@media (max-width: 768px) {
-    .services-section {
-        text-align: center;
-    }
-
-    .service-list li {
-        margin-bottom: 1.2rem;
-    }
-
-    .geo-shape {
-        margin-top: 2rem;
-    }
-}
-
-/* Fullscreen modal container */
-.fullscreen-modal {
-    display: none;
-    position: fixed;
-    z-index: 9999;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background: rgba(0, 0, 0, 0.95);
-    justify-content: center;
+.service-item {
+    display: flex;
+    flex-direction: row;
     align-items: center;
-    cursor: zoom-out;
-    transition: opacity 0.3s ease;
+    justify-content: space-between;
+    margin: 70px 0;
+    gap: 40px;
 }
 
-    /* Fullscreen image */
-    .fullscreen-modal img {
-        max-width: 95vw;
-        max-height: 95vh;
-        border-radius: 12px;
-        box-shadow: 0 0 20px rgba(0,0,0,0.5);
-        object-fit: contain;
+    .service-item.reverse {
+        flex-direction: row-reverse; /* <- ESSENCIAL */
     }
 
-
-    /* ============================================================================================= */
-
-    /* PAGE 1 */
-
-.sand-section {
-    max-width: 80%;
-    margin: 1rem auto;
-    display: flex;
-    flex-wrap: wrap;
-    background-color: #f7f9fc;   
-    gap: 20px;
+.service-image {
+    flex: 1;
+    max-width: 500px;
 }
 
-.sand-text {
-    flex: 1 1 400px;
-    padding: 20px;
-}
-
-    .sand-text h3 {
-        font-weight: 700;
-        font-size: 1.5rem;
-        margin-bottom: 16px;
-    }
-
-    .sand-text ul {
-        list-style: disc inside;
-        padding-left: 0;
-        margin: 0;
-        font-size: 1rem;
-        line-height: 1.6;
-    }
-
-.sand-image {
-    flex: 1 1 400px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-    .sand-image img {
-        max-width: 100%;
-        height: auto;
-        border-left: 1px solid #999;
-        padding-left: 20px;
-    }
-
-
-.sand-button-wrapper {
+.service-image img {
     width: 100%;
-    display: flex;
-    justify-content: center;
-    margin: 30px auto;
+    max-width: 700px;
+    height: auto;
+    border-radius: 8px;
 }
 
-.sand-button {
-    padding: 10px 5%;
-    margin: 0 10px;
-    font-size: 16px;
-    background-color: #005a9c;
-    color: white;
-    border: 2px solid #005a9c;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    text-decoration: none;
+.service-text {
+    flex: 1;
+    max-width: 500px;
 }
 
-    .sand-button:hover {
-        background-color: white;
-        color: #005a9c;
-        border-color: #005a9c;      
+    .service-text h3 {
+        font-size: 1.4rem;
+        margin-bottom: 10px;
     }

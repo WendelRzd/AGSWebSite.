@@ -1,0 +1,100 @@
+﻿@font-face{
+    font-family:'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style:normal;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    font-family:mont;
+}
+
+h1{
+    font-family:mont;
+}
+
+/* Seção 3 */
+
+/* ===================== SECTION PADDING ===================== */
+.latest-news {
+    background-color: white;
+    margin-top: 45px; /* Ajuste conforme a altura real da navbar */
+}
+
+/* ===================== CARD WRAPPER ===================== */
+.news-card {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+    .news-card:hover {
+        transform: scale(1.01);
+    }
+
+    /* ===================== BACKGROUND IMAGE ===================== */
+    .news-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+/* ===================== OVERLAY CONTENT ===================== */
+.news-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 2rem;
+    width: 100%;
+    color: white;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    transition: background 0.3s ease;
+}
+
+    .news-overlay h5 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .news-overlay p {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+        max-width: 600px;
+    }
+
+    .news-overlay span {
+        font-size: 0.875rem;
+        opacity: 0.9;
+    }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    .news-card {
+        height: 300px;
+    }
+
+    .news-overlay {
+        padding: 1rem;
+    }
+
+        .news-overlay h5 {
+            font-size: 1.3rem;
+        }
+
+        .news-overlay p {
+            font-size: 0.95rem;
+        }
+}
+
+
