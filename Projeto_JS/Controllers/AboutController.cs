@@ -17,10 +17,7 @@ namespace Projeto_JS.Controllers
                 ("Culture", "text") => "_CultureText",
 
                 ("Leadership", "img") => "_LeadershipImg",
-                ("Leadership", "text") => "_LeadershipText",
-
-                ("Locations", "img") => "_LocationsImg",
-                ("Locations", "text") => "_LocationsText",
+                ("Leadership", "text") => "_LeadershipText",    
                 _ => null
             };
 
