@@ -1,57 +1,35 @@
-﻿.services-section {
-    margin-top: 45px; /* Ajuste conforme a altura real da navbar */
-    padding: 60px 20px;
-    background-color: #fff;
+﻿.custom-service-section {
+    padding: 2.5rem;
 }
 
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
+.box-service {
+    border-bottom: 20px groove #d0e1f3;
+    padding: 3.5rem;
+    border-radius: 200px;
 }
 
-.section-title {
-    text-align: center;
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-}
-
-.section-subtitle,
-.section-description {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.service-item {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    margin: 70px 0;
-    gap: 40px;
-}
-
-    .service-item.reverse {
-        flex-direction: row-reverse; /* <- ESSENCIAL */
-    }
-
-.service-image {
-    flex: 1;
-    max-width: 500px;
-}
-
-.service-image img {
+.custom-service-section img {
     width: 100%;
-    max-width: 700px;
     height: auto;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
-.service-text {
-    flex: 1;
-    max-width: 500px;
+.custom-service-section h1 {
+    font-size: 2.5rem;
 }
 
-    .service-text h3 {
-        font-size: 1.4rem;
-        margin-bottom: 10px;
+.custom-service-section span {
+    color: #555;
+    font-size: 1rem;
+}
+
+.custom-service-section p {
+    font-size: 1.05rem;
+    color: #333;
+}
+
+@media (min-width: 992px) {
+    .custom-service-section img {
+        max-height: 400px;
     }
+}
