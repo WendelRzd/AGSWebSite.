@@ -1,0 +1,141 @@
+﻿.map-container img {
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.map-title {
+    font-weight: bold;
+    font-size: 2rem;
+    color: #0ff;
+    text-shadow: 1px 1px 6px rgba(0, 255, 255, 0.6);
+}
+
+.info-block {
+    background-color: #f8f9fa;
+    transition: transform 0.3s ease;
+}
+
+    .info-block:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 20px rgba(0, 123, 255, 0.2);
+    }
+
+.full-width-map-section {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    background-color: #fff;
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+}
+
+.map-container {
+    width: 100%;
+    text-align: center;
+}
+
+.map-full {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 900px; /* ajuste conforme necessário */
+    border-radius: 0;
+    box-shadow: none; /* ou mantenha se quiser sombra */
+}
+
+
+/* ===================== SECTION PADDING ===================== */
+.latest-news-section {
+    padding-top: 2rem;
+    padding-bottom: 6rem;
+    background-color: white;
+}
+
+/* ===================== CARD WRAPPER ===================== */
+.news-card {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+    .news-card:hover {
+        transform: scale(1.01);
+    }
+
+    /* ===================== BACKGROUND IMAGE ===================== */
+    .news-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+/* ===================== OVERLAY CONTENT ===================== */
+.news-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 2rem;
+    width: 100%;
+    color: white;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    transition: background 0.3s ease;
+}
+
+    .news-overlay h5 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .news-overlay p {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+        max-width: 600px;
+    }
+
+    .news-overlay span {
+        font-size: 0.875rem;
+        opacity: 0.9;
+    }
+
+/* ===================== BUTTON ===================== */
+.news {
+    background-color: #ffffff;
+    padding: 0.7rem 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #6c757d;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+    .news:hover {
+        background-color: #e3e6ea;
+        border-color: #495057;
+        color: #034863;
+    }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    .news-card {
+        height: 300px;
+    }
+
+    .news-overlay {
+        padding: 1rem;
+    }
+
+        .news-overlay h5 {
+            font-size: 1.3rem;
+        }
+
+        .news-overlay p {
+            font-size: 0.95rem;
+        }
+}

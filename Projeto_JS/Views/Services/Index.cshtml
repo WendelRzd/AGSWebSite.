@@ -1,51 +1,134 @@
-﻿
-<link rel="stylesheet" href="~/css/Services.css" asp-append-version="true" />
+﻿<link rel="stylesheet" href="~/css/Services.css" asp-append-version="true" />
 
-<section class="services-section py-5">
-    <div class="container">
-        <h2 class="section-title">Our Services</h2>
-        <p class="section-subtitle">What We Do</p>
-        <p class="section-description">
-            AGS delivers data-driven support for shoreline, seafloor, and infrastructure projects through expert-led, science-first consulting. We specialize in coastal and marine investigations, regulatory support, and integrated project delivery. AGS works with a trusted network of specialized partners and subcontractors to scale services as needed, while maintaining full technical oversight and quality control.
-        </p>
-        <div class="row">
-            <div class="col-lg-6">
-                <ul class="service-list">
-                    <li><a asp-controller="Services" asp-action="Page1">Sand Resource & Sediment Investigations</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page2">Seafloor & Harbor‑Bottom Mapping</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page3">Beach & Shoreline Monitoring</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page4">Geophysical & Geotechnical Surveys</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page5">Geohazard & Utility Corridor Assessments</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page6">Navigation Channel & Port Support</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page7">Regulatory & Environmental Support</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page8">Project Management</a><br><span>Expert insights beneath the surface.</span></li>
-                    <li><a asp-controller="Services" asp-action="Page9">GIS & DATA Management</a><br><span>Expert insights beneath the surface.</span></li>
-                </ul>
-            </div>
-            <div class="col-lg-6">
-                <div class="image-shape">
-                    <img src="/img/Service/serviceHeader.png" alt="Geoscience illustration">
-                </div>
-            </div>
+<div class="custom-service-section container mt-5">
+
+    <!-- Cabeçalho (h1, h6, span) -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">SERVICES</h1>
+        <h6 class="text-secondary">We’d love to hear from you</h6>
+        <span>Fill out the form below and we’ll get back to you shortly.</span>
+    </div>
+
+    <!-- Linha 1: IMG esquerda, TEXTO direita -->
+    <div class="row align-items-center mb-5 box-service">
+        <div class="col-md-7 mb-3 mb-md-0">
+            <img src="~/img/Service/Sand_Sediment.jpeg" alt="Contact Illustration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-5">
+            <h5>Why reach out?</h5>
+            <p>Our experts are here to support your coastal and geoscience projects with innovative solutions tailored to your needs.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.</p>
         </div>
     </div>
-</section>
 
-<div id="fullscreenImageModal" class="fullscreen-modal" onclick="closeFullscreen()">
-    <img id="fullscreenImage" src="" alt="Fullscreen Image">
+    <!-- Linha 2: TEXTO esquerda, IMG direita -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse box-service">
+        <div class="col-md-6 mb-3 mb-md-0">
+            <img src="~/img/Service/Seafloor_Harbor.jpeg" alt="Team Collaboration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h5>Talk to our team</h5>
+            <p>Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.</p>
+        </div>
+    </div>
+
+    <!-- Linha 1: IMG esquerda, TEXTO direita -->
+    <div class="row align-items-center mb-5 box-service">
+        <div class="col-md-7 mb-3 mb-md-0">
+            <img src="~/img/Service/Sand_Sediment.jpeg" alt="Contact Illustration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-5">
+            <h5>Why reach out?</h5>
+            <p>
+                Our experts are here to support your coastal and geoscience projects with innovative solutions tailored to your needs.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+
+    <!-- Linha 2: TEXTO esquerda, IMG direita -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse box-service">
+        <div class="col-md-6 mb-3 mb-md-0">
+            <img src="~/img/Service/Seafloor_Harbor.jpeg" alt="Team Collaboration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h5>Talk to our team</h5>
+            <p>
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+    <!-- Linha 1: IMG esquerda, TEXTO direita -->
+    <div class="row align-items-center mb-5 box-service">
+        <div class="col-md-7 mb-3 mb-md-0">
+            <img src="~/img/Service/Sand_Sediment.jpeg" alt="Contact Illustration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-5">
+            <h5>Why reach out?</h5>
+            <p>
+                Our experts are here to support your coastal and geoscience projects with innovative solutions tailored to your needs.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+
+    <!-- Linha 2: TEXTO esquerda, IMG direita -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse box-service">
+        <div class="col-md-6 mb-3 mb-md-0">
+            <img src="~/img/Service/Seafloor_Harbor.jpeg" alt="Team Collaboration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h5>Talk to our team</h5>
+            <p>
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+    <!-- Linha 1: IMG esquerda, TEXTO direita -->
+    <div class="row align-items-center mb-5 box-service">
+        <div class="col-md-7 mb-3 mb-md-0">
+            <img src="~/img/Service/Sand_Sediment.jpeg" alt="Contact Illustration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-5">
+            <h5>Why reach out?</h5>
+            <p>
+                Our experts are here to support your coastal and geoscience projects with innovative solutions tailored to your needs.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+
+    <!-- Linha 2: TEXTO esquerda, IMG direita -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse box-service">
+        <div class="col-md-6 mb-3 mb-md-0">
+            <img src="~/img/Service/Seafloor_Harbor.jpeg" alt="Team Collaboration" class="img-fluid rounded">
+        </div>
+        <div class="col-md-6">
+            <h5>Talk to our team</h5>
+            <p>
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+                Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
+            </p>
+        </div>
+    </div>
+
 </div>
-
-<script>
-    // Quando a imagem é clicada, abre em tela cheia
-    document.querySelector('.image-shape img').addEventListener('click', function () {
-        const modal = document.getElementById('fullscreenImageModal');
-        const modalImg = document.getElementById('fullscreenImage');
-        modalImg.src = this.src;
-        modal.style.display = 'flex';
-    });
-
-    // Fecha modal ao clicar
-    function closeFullscreen() {
-        document.getElementById('fullscreenImageModal').style.display = 'none';
-    }
-</script>
