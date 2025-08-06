@@ -5,11 +5,40 @@
     overflow-x: hidden;
 }
 
-#splash.fade-out {
-    opacity: 0;
-    transition: opacity 0.1s ease-out;
-    pointer-events: none;
+#splash {
+    position: fixed;
+    z-index: 999999;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    opacity: 1; /* Começa visível */
 }
+
+    #splash video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0; /* começa invisível */
+        transition: opacity 1s ease-in-out;
+    }
+
+        #splash video.visible {
+            opacity: 1; /* aplica fade-in no vídeo */
+        }
+
+    #splash.fade-out {
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+        pointer-events: none;
+    }
+
+
 
 @font-face{
     font-family:'mont';

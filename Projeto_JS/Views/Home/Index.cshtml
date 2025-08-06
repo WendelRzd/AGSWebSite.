@@ -4,18 +4,11 @@
 
 <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
 
-<<<<<<< HEAD
-<div id="splash" style="position: fixed; z-index: 999999; width: 100vw; height: 100vh; background: black;">
-    <video id="splashVideo" autoplay muted playsinline style="width: 100%; height: 100%; object-fit: cover;">
+<div id="splash">
+    <video id="splashVideo" autoplay muted playsinline>
         <source src="/img/home/videos/inicio1.mov" type="video/mp4">
-        Seu navegador não suporta vídeos.
     </video>
 </div>
-=======
-@* <div id="splash" style="position: fixed; z-index: 999999; width: 100vw; height: 100vh; background: black;">
-    <img src="~/img/Home/abertura.gif" id="splashImage" style="width: 100%; height: 100%; object-fit: cover;" />
-</div> *@
->>>>>>> 336eb0a371b16ed22a75b4138bfd2b26ec571e20
 
 <!-- SEÇÃO 1 / CARROSSEL -->
 <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
@@ -218,13 +211,33 @@
 
 
 <script>
-    setTimeout(() => {
-        const splash = document.getElementById('splash');
-        splash.classList.add('fade-out');
-        setTimeout(() => splash.remove(), 500); // tempo da transição fade
-    }, 2500); // tempo de exibição do GIF em milissegundos
-</script>
+    const splash = document.getElementById('splash');
+    const splashVideo = document.getElementById('splashVideo');
+    const navbar = document.getElementById('mainNavbar');
 
+    // Quando o vídeo começa a rodar, aplica fade-in no vídeo
+    splashVideo.addEventListener('playing', () => {
+        splashVideo.classList.add('visible');
+    });
+
+    // Pular o final para evitar tela preta
+    splashVideo.addEventListener('timeupdate', () => {
+        if (splashVideo.duration - splashVideo.currentTime < 0.3) {
+            splashVideo.pause();
+            splashVideo.dispatchEvent(new Event('ended'));
+        }
+    });
+
+    // Quando o vídeo termina, fade-out no splash
+    splashVideo.addEventListener('ended', () => {
+        splash.classList.add('fade-out');
+
+        setTimeout(() => {
+            splash.remove();
+            if (navbar) navbar.classList.remove('hidden');
+        }, 1000); // tempo do fade-out
+    });
+</script>
 
 <style>
     #dify-chatbot-bubble-button {
