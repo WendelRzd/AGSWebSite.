@@ -1,7 +1,70 @@
-﻿.map-container img {
+﻿
+
+
+@font-face {
+    font-family: 'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+#titulonews {
+    font-family: mont;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    background-color: #2B2B2E;
+    border-radius: 20px;
+    padding: 15px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.latest-news-section .container {
+    padding: 0;
+    margin: 0 auto;
+}
+
+
+
+
+
+.latest-news-section {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    padding: 0;
+    background-image: url('/img/Home/projeto.jpg'); /* caminho ajustado */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+    
+}
+
+
+    .latest-news-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        z-index: -1;
+    }
+
+    .map-container{
+        background-color:black;
+    }
+
+   
+
+.map-container img {
     max-height: 400px;
     object-fit: cover;
     border-radius: 10px;
+    background-color:red;
 }
 
 .map-title {
@@ -9,6 +72,11 @@
     font-size: 2rem;
     color: #0ff;
     text-shadow: 1px 1px 6px rgba(0, 255, 255, 0.6);
+    font-family:mont;
+}
+
+#titulonews{
+    font-family: mont;
 }
 
 .info-block {
@@ -27,7 +95,7 @@
     margin-right: calc(-50vw + 50%);
     background-color: #fff;
     padding-top: 4rem;
-    padding-bottom: 5rem;
+    padding-bottom: 0;
 }
 
 .map-container {
@@ -43,6 +111,7 @@
     max-height: 900px; /* ajuste conforme necessário */
     border-radius: 0;
     box-shadow: none; /* ou mantenha se quiser sombra */
+   
 }
 
 
@@ -121,6 +190,8 @@
         color: #034863;
     }
 
+
+
 /* ===================== RESPONSIVE ===================== */
 @media (max-width: 768px) {
     .news-card {
@@ -138,4 +209,7 @@
         .news-overlay p {
             font-size: 0.95rem;
         }
+
+  
+
 }
