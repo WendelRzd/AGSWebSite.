@@ -1,4 +1,62 @@
-﻿.custom-new-section {
+﻿
+@font-face {
+    font-family: 'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+#titulonews2 {
+    font-family: mont;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    background-color: #2B2B2E;
+    border-radius: 20px;
+    padding: 15px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.custom-new-section .container {
+    padding: 0;
+    margin: 0 auto;
+}
+
+
+
+.custom-new-section {
+    position: relative;
+    width: 10vw; 
+    margin-left: calc(-50vw + 50%);
+    padding: 0;
+    background-image: url('/img/Home/news.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+
+    .custom-new-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        z-index: -1;
+    }
+
+
+
+
+
+
+
+.custom-new-section {
     padding: 2.5rem;
 }
 
