@@ -149,16 +149,16 @@ video {
 }
 
 .grid-title {
-    font-size: 2.2rem;
-    color: #034863;
-    text-align: center;
-    margin-bottom: 3rem;
+    font-size: 4.2rem;
+    color: wheat;
+    background-color:#2B2B2E;
+    border-radius: 16px;
 }
 
 /* FORÇA 3 COLUNAS FIXAS EM TODA TELA */
 .grid-wrapper {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
     justify-items: center;
     align-items: center;
@@ -168,21 +168,19 @@ video {
 .grid-item {
     text-align: center;
     text-decoration: none;
-    padding: 1.5rem;
+    padding: 3.5rem;
     border: 1px solid #d0e1f3;
-    border-radius: 8px;
+    border-radius: 100px;
     transition: all 0.3s ease;
-    background-color: #f9fcff;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     width: 100%;
     height: 100%;
 }
 
     .grid-item img {
-        width: 60px;
-        height: 60px;
-        object-fit: contain;
-        margin-bottom: 1rem;
+        width: 150px;
+        height: 160px;
+        margin-bottom: 1.5rem;
     }
 
     .grid-item p {
@@ -195,10 +193,8 @@ video {
 
     /* ================= HOVER ================= */
     .grid-item:hover {
-        background-color: #e8f4fc;
         border-color: #0277bc;
-        transform: translateY(-4px);
-        box-shadow: 0 8px 16px rgba(0, 123, 255, 0.1);
+        box-shadow: 0 1px 1px #0277bc;
     }
 
 /* ========== BLOQUEIA O RESPONSIVO AUTOMÁTICO ========== */
@@ -230,8 +226,14 @@ video {
     background-color: white;
 }
 
-/* ===================== CARD WRAPPER ===================== */
-.news-card {
+    .latest-news-section h2 {
+        font-size: 4.2rem;
+        color: wheat;
+        background-color: #2B2B2E;
+        border-radius: 16px;
+    }
+    /* ===================== CARD WRAPPER ===================== */
+    .news-card {
     position: relative;
     width: 100%;
     height: 420px;

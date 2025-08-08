@@ -16,9 +16,8 @@ html, body {
 
 .heroAbout,
 .heroCulture,
-.heroHistory,
-.heroLeadership,
-.heroLocations {
+.heroLeadership
+ {
     width: 100vw;
     height: 40vh;
     background-size: cover;
@@ -29,100 +28,24 @@ html, body {
 }
 
 .heroAbout {
-    background-image: url('/img/About/AboutHeader.jpg');
+    background-image: url('/img/About/Aboutheader.png');
 }
 
 .heroCulture {
     background-image: url('/img/About/CultureHeader.jpg');
 }
 
-.heroHistory {
-    background-image: url('/img/About/HistoryHeader.jpg');
-}
-
 .heroLeadership {
     background-image: url('/img/About/LeadershipHeader.jpg');
 }
 
-.heroLocations {
-    background-image: url('/img/About/LocationsHeader.jpg');
+
+.bloco2 {
+    text-align: center;
 }
 
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: var(--overlay-color);
-}
-
-.hero .container {
-    padding-left: 0;
-    padding-right: 0;
-    max-width: 100% !important;
-    position: relative;
-    z-index: 1;
-}
-
-/* ---------------- Cores e Tipografia ---------------- */
-
-.text-primary {
-    color: var(--primary-color) !important;
-}
-
-.bg-primary {
-    background-color: var(--primary-color) !important;
-}
-
-p {
-    line-height: 1.7;
-}
-
-/* ---------------- Seção 2 ---------------- */
-
-.py-5 {
-    padding-top: 5rem;
-    padding-bottom: 13rem;
-}
-
-    .py-5 h2.text-center {
-        margin-bottom: 3rem;
-        font-weight: 700;
-    }
-
- /* Cards */
-.card {
-    height: 100%;
-    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 0.075);
-}
-
-.card-img-top {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
-.card-body {
-    padding: 1rem;
-}
-
-.card-title {
-    font-weight: 600;
-}
-
-.card-text {
-    font-size: 0.95rem;
-}
-
-.card-footer {
-    background-color: white;
-    border: 0;
-    color: #6c757d;
-    font-size: 0.875rem;
-    padding: 0.5rem 0;
-}
 
 /* ---------------- Responsive ---------------- */
-
 @media (max-width: 767.98px) {
     .py-5.bg-light img.mb-3 {
         height: 60px;

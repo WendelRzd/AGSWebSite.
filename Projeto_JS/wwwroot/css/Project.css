@@ -34,12 +34,11 @@
     width: 100vw;
     margin-left: calc(-50vw + 50%);
     padding: 0;
-    background-image: url('/img/Home/projeto.jpg'); /* caminho ajustado */
+    background-image: url('/img/Project/backgroundpage.jpg'); /* caminho ajustado */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     z-index: 1;
-    
 }
 
 
