@@ -34,7 +34,11 @@
     width: 100vw;
     margin-left: calc(-50vw + 50%);
     padding: 0;
+<<<<<<< HEAD
     background-image: url('/img/Project/backgroundpage.jpg'); /* caminho ajustado */
+=======
+    background-image: url('/img/Home/projeto.jpg'); 
+>>>>>>> f1bc573e9971f73031749db1697144560a790bd9
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
