@@ -1,24 +1,53 @@
 ﻿<link rel="stylesheet" href="~/css/Project.css" asp-append-version="true" />
 
-<div class="full-width-map-section">
+<div>
 
     <!-- MAPA futurista -->
-    <div class="map-container" >
-        <img src="~/img/Project/map1.png" alt="Mapa Futurista" class="map-full" style="border-radius:50px" />
-
-    </div>
-
     <!-- Ícone ou marcador no centro -->
-    
+
 
     <section class="py-5 latest-news-section">
+
+        <div class="map-container">
+            <div class="map-wrapper">
+                <img src="~/img/Project/map1.png" alt="Mapa Futurista" class="map-full" />
+
+                <!-- Pontos no mapa -->
+                <div class="map-point base" style="top: 40%; left: 50%;" data-target="section1">
+                    <div class="tooltip">Base Operacional
+                        <p>Iniciada em #2019</p>
+                    </div>
+                    
+                </div>
+
+                <div class="map-point project" style="top: 55%; left: 40%;" data-target="section2">
+                    <div class="tooltip">Projeto A</div>
+                </div>
+            </div>
+
+            <!-- Legenda -->
+            <div class="map-legend">
+                <div class="legend-item">
+                    <span class="legend-dot base-dot"></span>
+                    <span>Base Operacional</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-dot project-dot"></span>
+                    <span>Projetos</span>
+                </div>
+            </div>
+        </div>
+
+
+
+
         <div class="container">
             <h2 id="titulonews" class="text-center mb-5 fw-bold">LATEST PROJECT</h2>
 
-            <div class="news-card mb-4">
+            <div class="news-card mb-4" id="section1">
                 <img src="~/img/Project/project1.JPG" alt="News 1">
                 <div class="news-overlay">
-                    <h5>New Partnership Announced</h5>
+                    <h5>Centro Operacional</h5>
                     <p>AGS joins forces with key players to expand infrastructure initiatives globally.</p>
                     <span>July 2025</span>
                 </div>
@@ -33,10 +62,10 @@
                 </div>
             </div>
 
-            <div class="news-card mb-4">
+            <div class="news-card mb-4" id="section2">
                 <img src="~/img/Project/project3.JPG" alt="News 2">
                 <div class="news-overlay">
-                    <h5>A Guide to GIS + AI</h5>
+                    <h5>Laboratório Geo</h5>
                     <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
                     <span>June 2025</span>
                 </div>
@@ -54,3 +83,15 @@
         </div>
     </section>
 </div>
+
+<script>
+    document.querySelectorAll('.map-point').forEach(point => {
+        point.addEventListener('click', () => {
+            const targetId = point.getAttribute('data-target');
+            const target = document.querySelector('#' + targetId);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>

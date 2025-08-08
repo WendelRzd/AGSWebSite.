@@ -54,18 +54,9 @@
         z-index: -1;
     }
 
-    .map-container{
-        background-color:black;
-    }
 
-   
 
-.map-container img {
-    max-height: 400px;
-    object-fit: cover;
-    border-radius: 10px;
-    background-color:red;
-}
+
 
 .map-title {
     font-weight: bold;
@@ -89,30 +80,114 @@
         box-shadow: 0 4px 20px rgba(0, 123, 255, 0.2);
     }
 
-.full-width-map-section {
-    width: 100vw;
-    margin-left: calc(-50vw + 50%);
-    margin-right: calc(-50vw + 50%);
-    background-color: #fff;
-    padding-top: 4rem;
-    padding-bottom: 0;
-}
+/* =========================================================== */
 
 .map-container {
-    width: 100%;
-    text-align: center;
+    position: relative;
+    width: 70%;
+    padding: 3rem 0;
+    max-width: 800px;
+    margin: auto;
 }
 
-.map-full {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-    max-height: 900px; /* ajuste conforme necessário */
-    border-radius: 0;
-    box-shadow: none; /* ou mantenha se quiser sombra */
-   
+.map-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 50%;
+    transition: transform 0.4s ease;
 }
+
+    .map-wrapper img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+.map-container:hover .map-wrapper img {
+    transform: scale(1.05);
+}
+
+/* Pontos no mapa */
+.map-point {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+}
+
+    /* Cores específicas */
+    .map-point.base {
+        background-color: orange;
+    }
+
+    .map-point.project {
+        background-color: #00f2ff;
+    }
+
+/* Tooltip opcional */
+.tooltip {
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    font-size: 12px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.map-point:hover .tooltip {
+    opacity: 1;
+}
+
+/* Legenda */
+.map-legend {
+    position: absolute;
+    top: 50%;
+    right: -160px;
+    transform: translateY(-50%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.map-container:hover .map-legend {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.base-dot {
+    background-color: orange;
+}
+
+.project-dot {
+    background-color: #00f2ff;
+}
+
+
 
 
 /* ===================== SECTION PADDING ===================== */
