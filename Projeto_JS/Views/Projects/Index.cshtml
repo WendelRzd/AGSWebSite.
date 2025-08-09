@@ -14,10 +14,11 @@
 
                 <!-- Pontos no mapa -->
                 <div class="map-point base" style="top: 40%; left: 50%;" data-target="section1">
-                    <div class="tooltip">Base Operacional
+                    <div class="tooltip">
+                        Base Operacional
                         <p>Iniciada em #2019</p>
                     </div>
-                    
+
                 </div>
 
                 <div class="map-point project" style="top: 55%; left: 40%;" data-target="section2">
@@ -84,6 +85,18 @@
     </section>
 </div>
 
+<!-- Modal -->
+<div class="project-modal" id="projectModal">
+    <div class="project-modal-content">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img id="modalImage" src="" alt="Project Image">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <small id="modalDate"></small>
+    </div>
+</div>
+
+
 <script>
     document.querySelectorAll('.map-point').forEach(point => {
         point.addEventListener('click', () => {
@@ -94,4 +107,39 @@
             }
         });
     });
+
+    const modal = document.getElementById('projectModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDescription = document.getElementById('modalDescription');
+    const modalDate = document.getElementById('modalDate');
+    const modalClose = document.getElementById('modalClose');
+
+    document.querySelectorAll('.news-card').forEach(card => {
+        card.addEventListener('click', () => {
+            const imgSrc = card.querySelector('img').src;
+            const title = card.querySelector('h5').innerText;
+            const description = card.querySelector('p').innerText;
+            const date = card.querySelector('span').innerText;
+
+            modalImage.src = imgSrc;
+            modalTitle.innerText = title;
+            modalDescription.innerText = description;
+            modalDate.innerText = date;
+
+            modal.classList.add('active');
+        });
+    });
+
+    modalClose.addEventListener('click', () => {
+        modal.classList.remove('active');
+    });
+
+    // Fechar clicando fora do conteúdo
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            modal.classList.remove('active');
+        }
+    });
+
 </script>

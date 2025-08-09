@@ -1,5 +1,12 @@
 ﻿/* ---------------- Navegação ---------------- */
 
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+
 .navbar {
     background-color: white;
 }
@@ -46,52 +53,116 @@
 
 /* ---------------- Rodapé ---------------- */
 
-.site-footer {
-    background-color: #2b2b2e;
+.footer {
+    background-color: #2c2c2c;
     color: white;
-    padding-top: 4rem;
-    padding-bottom: 2rem;
+    padding: 30px 0 10px;
+    font-family: Arial, sans-serif;
+    width: 100%; /* Garante que o background vá até as bordas */
 }
 
-    .site-footer img {
-        max-width: 100%;
-        height: auto;
-    }
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+    width: 100%; /* Garante que o conteúdo se adapte à largura */
+    padding: 0 20px; /* Adiciona um espaçamento lateral */
+}
 
-    .site-footer h6 {
-        text-transform: uppercase;
+/* Logo */
+.footer-logo img {
+    max-width: 280px;
+    height: auto;
+}
+
+/* Links */
+.footer-links {
+    display: flex;
+    gap: 40px;
+    margin: auto;
+    gap: 130px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+    .footer-column h4 {
         font-weight: bold;
-        margin-bottom: 1rem;
+        margin-bottom: 6px;
     }
 
-    .site-footer a {
-        color: white;
+    .footer-column a {
+        color: #ccc;
         text-decoration: none;
-        font-size: 0.875rem;
-        transition: color 0.3s;
+        font-size: 14px;
     }
 
-        .site-footer a:hover {
-            color: #0d6efd;
+        .footer-column a:hover {
+            color: #fff;
         }
 
-/* Ícones sociais */
-.social-icons a {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.5rem 1rem;
-    background-color: #ffffff22;
-    border-radius: 30px;
-    transition: background-color 0.3s;
-   
+/* Botões sociais */
+.social-btn {
+    background-color: #444;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
 }
 
-    .social-icons a:hover {
-        background-color: #0d6efd;
-        color: white;
+    .social-btn:hover {
+        background-color: #666;
     }
 
-.social-icons i {
-    font-size: 1.2rem;
+/* Linha inferior */
+.footer-bottom {
+    border-top: 1px solid #444;
+    margin-top: 20px;
+    padding-top: 8px;
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
 }
 
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+}
+
+/* RESPONSIVIDADE PARA TABLETS */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .footer-column {
+        align-items: center;
+    }
+}
