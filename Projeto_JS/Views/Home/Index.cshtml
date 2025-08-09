@@ -1,4 +1,5 @@
-﻿@{
+﻿@inject Microsoft.AspNetCore.Mvc.Localization.IViewLocalizer Localizer
+@{
     ViewData["Title"] = "";
 }
 
@@ -23,7 +24,7 @@
                        class="position-absolute w-100 h-100 object-fit-cover"
                        style="top: 0; left: 0; z-index: 0;">
                     <source src="~/img/Home/video_onda2.mp4" type="video/mp4">
-                    Seu navegador não suporta vídeo em HTML5.
+                    @Localizer["VideoNotSupported"]
                 </video>
 
                 <!-- Overlay opcional -->
@@ -31,8 +32,8 @@
 
                 <!-- Conteúdo -->
                 <div class="container text-center position-relative z-1">
-                    <h1 class="display-4 fw-bold">AGS - Applied Geosciences & Coastal</h1>
-                    <p class="lead">Firm is now No. 39 on ENR Top 500 Design Firms List</p>
+                    <h1 class="display-4 fw-bold">@Localizer["Slide1Title"]</h1>
+                    <p class="lead">@Localizer["Slide1Description"]</p>
                 </div>
             </div>
         </div>
@@ -46,7 +47,7 @@
                        class="position-absolute w-100 h-100 object-fit-cover"
                        style="top: 0; left: 0; z-index: 0;">
                     <source src="~/img/Home/video_desert.mp4" type="video/mp4">
-                    Seu navegador não suporta vídeo em HTML5.
+                    @Localizer["VideoNotSupported"]
                 </video>
 
                 <!-- Overlay opcional -->
@@ -54,8 +55,8 @@
 
                 <!-- Conteúdo -->
                 <div class="container text-center position-relative z-1">
-                    <h1 class="display-4 fw-bold">Desert</h1>
-                    <p class="lead">Geoscience that Transforms Landscapes</p>
+                    <h1 class="display-4 fw-bold">@Localizer["Slide2Title"]</h1>
+                    <p class="lead">@Localizer["Slide2Description"]</p>
                 </div>
             </div>
         </div>
@@ -69,7 +70,7 @@
                        class="position-absolute w-100 h-100 object-fit-cover"
                        style="top: 0; left: 0; z-index: 0;">
                     <source src="~/img/Home/video_floresta.mp4" type="video/mp4">
-                    Seu navegador não suporta vídeo em HTML5.
+                    @Localizer["VideoNotSupported"]
                 </video>
 
                 <!-- Overlay opcional -->
@@ -77,8 +78,8 @@
 
                 <!-- Conteúdo -->
                 <div class="container text-center position-relative z-1">
-                    <h1 class="display-4 fw-bold">3</h1>
-                    <p class="lead">Specialists in coastal and marine environments</p>
+                    <h1 class="display-4 fw-bold">@Localizer["Slide3Title"]</h1>
+                    <p class="lead">@Localizer["ServiceGeotech"]</p>
                 </div>
             </div>
         </div>
@@ -87,94 +88,92 @@
 
     <!-- Botões fixos -->
     <div class="carousel-buttons">
-        <a asp-controller="Services" asp-action="Index" class="btn btn-primary">Services</a>
-        <a asp-controller="Contact" asp-action="Index" class="btn btn-outline-light">Contact</a>
+        <a asp-controller="Services" asp-action="Index" class="btn btn-primary">@Localizer["BtnServices"]</a>
+        <a asp-controller="Contact" asp-action="Index" class="btn btn-outline-light">@Localizer["BtnContact"]</a>
     </div>
 
     <!-- Controles laterais -->
     <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
+        <span class="visually-hidden">@Localizer["CarouselPrev"]</span>
     </button>
     <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
+        <span class="visually-hidden">@Localizer["CarouselNext"]</span>
     </button>
 </div>
 
 <!-------------------------------------------------------------------------------->
 <!-- SEÇÃO 2 -->
-
 <section class="services-grid py-5">
     <div class="container">
-        <h2 class="grid-title text-center mb-5">SERVICES</h2>
+        <h2 class="grid-title text-center mb-5">@Localizer["ServicesTitle"]</h2>
         <div class="grid-wrapper mb-4">
 
             <a class="grid-item">
-                <img src="/img/Home/ServiceSand.png" alt="Sand" />
-                <p>Sand Resource & Sediment Investigations</p>
+                <img src="/img/Home/ServiceSand.png" alt="@Localizer["ServiceSand"]" />
+                <p>@Localizer["ServiceSand"]</p>
             </a>
 
             <a class="grid-item">
-                <img src="/img/Home/serviceSeafloor.png" alt="Seafloor" />
-                <p>Seafloor & Harbor‑Bottom Mapping</p>
+                <img src="/img/Home/serviceSeafloor.png" alt="@Localizer["ServiceSeafloor"]" />
+                <p>@Localizer["ServiceSeafloor"]</p>
             </a>
 
             <a class="grid-item">
-                <img src="/img/Home/serviceBeach.png" alt="Beach" />
-                <p>Beach & Shoreline Monitoring</p>
+                <img src="/img/Home/serviceBeach.png" alt="@Localizer["ServiceBeach"]" />
+                <p>@Localizer["ServiceBeach"]</p>
             </a>
 
             <a class="grid-item">
-                <img src="/img/Home/serviceProject.png" alt="Project" />
-                <p>Project Management</p>
+                <img src="/img/Home/serviceProject.png" alt="@Localizer["ServiceProject"]" />
+                <p>@Localizer["ServiceProject"]</p>
             </a>
 
             <a class="grid-item">
-                <img src="/img/Home/serviceGeoc.png" alt="Geotech" />
-                <p>Geophysical & Geotechnical Surveys</p>
+                <img src="/img/Home/serviceGeoc.png" alt="@Localizer["ServiceGeotech"]" />
+                <p>@Localizer["ServiceGeotech"]</p>
             </a>
 
             <a class="grid-item">
-                <img src="/img/Home/servicehazard.png" alt="Geo Corridor" />
-                <p>Geohazard & Utility Corridor Assessments</p>
+                <img src="/img/Home/servicehazard.png" alt="@Localizer["ServiceGeoCorridor"]" />
+                <p>@Localizer["ServiceGeoCorridor"]</p>
             </a>
 
         </div>
         <div class="text-center">
-            <a class="btn btn-light news w-100" asp-controller="Services" asp-action="Index">READ ALL SERVICES</a>
+            <a class="btn btn-light news w-100" asp-controller="Services" asp-action="Index">@Localizer["BtnReadAllServices"]</a>
         </div>
     </div>
 </section>
-
 
 <!-------------------------------------------------------------------------------->
 <!-- SEÇÃO 3 -->
 
 <section class="py-5 latest-news-section">
     <div class="container">
-        <h2 class="text-center mb-5 fw-bold">PROJECTS</h2>
+        <h2 class="text-center mb-5 fw-bold">@Localizer["ProjectsTitle"]</h2>
 
         <div class="news-card mb-4">
-            <img src="/img/Home/project1.jpg" alt="News 1">
+            <img src="/img/Home/project1.jpg" alt="@Localizer["Project1Title"]">
             <div class="news-overlay">
-                <h5>New Partnership Announced</h5>
-                <p>AGS joins forces with key players to expand infrastructure initiatives globally.</p>
-                <span>July 2025</span>
+                <h5>@Localizer["Project1Title"]</h5>
+                <p>@Localizer["Project1Description"]</p>
+                <span>@Localizer["Project1Date"]</span>
             </div>
         </div>
 
         <div class="news-card mb-4">
-            <img src="/img/Home/project2.jpg" alt="News 2">
+            <img src="/img/Home/project2.jpg" alt="@Localizer["Project2Title"]">
             <div class="news-overlay">
-                <h5>A Guide to GIS + AI</h5>
-                <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
-                <span>June 2025</span>
+                <h5>@Localizer["Project2Title"]</h5>
+                <p>@Localizer["Project2Description"]</p>
+                <span>@Localizer["Project2Date"]</span>
             </div>
         </div>
 
         <div class="text-center">
-            <a class="btn btn-light news w-100" asp-controller="Projects" asp-action="Index">READ ALL PROJECTS</a>
+            <a class="btn btn-light news w-100" asp-controller="Projects" asp-action="Index">@Localizer["BtnReadAllProjects"]</a>
         </div>
     </div>
 </section>
@@ -196,7 +195,6 @@
         id="4Q4zo52cQgXHOaM9"
         defer>
 </script>
-
 
 <script>
     const splash = document.getElementById('splash');
@@ -237,6 +235,3 @@
         height: 40rem !important;
     }
 </style>
-
-
-

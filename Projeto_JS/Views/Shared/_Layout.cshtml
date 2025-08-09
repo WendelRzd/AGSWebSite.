@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] AGS - Applied Geosciences & Coastal Solutions</title>
+    @inject Microsoft.AspNetCore.Mvc.Localization.IViewLocalizer Localizer
     <link rel="icon" type="image/x-icon" href="@Url.Content("~/img/Applied.jpg")" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/_Layout.css" asp-append-version="true" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-
 </head>
 <body>
     <header>
@@ -27,25 +27,35 @@
 
                 <!-- LINKS DE NAVEGAÇÃO -->
                 <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
-                    <ul class="navbar-nav">
+                    <ul class="navbar-nav align-items-center">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-controller="About" asp-action="Index">ABOUT</a>
+                            <a class="nav-link text-dark" asp-controller="About" asp-action="Index">@Localizer["NavAbout"]</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-controller="Services" asp-action="Index">SERVICES</a>
+                            <a class="nav-link text-dark" asp-controller="Services" asp-action="Index">@Localizer["NavServices"]</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-controller="Projects" asp-action="Index">PROJECTS</a>
+                            <a class="nav-link text-dark" asp-controller="Projects" asp-action="Index">@Localizer["NavProjects"]</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-controller="News" asp-action="Index">NEWS</a>
+                            <a class="nav-link text-dark" asp-controller="News" asp-action="Index">@Localizer["NavNews"]</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-controller="Contact" asp-action="Index">CONTACT</a>
+                            <a class="nav-link text-dark" asp-controller="Contact" asp-action="Index">@Localizer["NavContact"]</a>
+                        </li>
+
+                        <!-- Dropdown de idiomas -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-dark" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                @Localizer["LanguageDropdown"]
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item" href="?culture=pt-BR">@Localizer["LanguagePortuguese"]</a></li>
+                                <li><a class="dropdown-item" href="?culture=en-US">@Localizer["LanguageEnglish"]</a></li>
+                            </ul>
                         </li>
                     </ul>
                 </div>
-
             </div>
         </nav>
     </header>
@@ -65,7 +75,7 @@
                 </div>
 
                 <div class="footer-column">
-                    <h4>OFFICE</h4>
+                    <h4>@Localizer["FooterOffice"]</h4>
                     <a href="#">News</a>
                     <a href="#">Safety</a>
                     <a href="#">Careers</a>
@@ -73,7 +83,7 @@
                 </div>
 
                 <div class="footer-column">
-                    <h4>CONTACT</h4>
+                    <h4>@Localizer["FooterContact"]</h4>
                     <a href="#">News</a>
                     <a href="#">Safety</a>
                     <a href="#">Careers</a>
@@ -81,24 +91,21 @@
                 </div>
 
                 <div class="footer-column">
-                    <h4>FOLLOW US</h4>
-                    <a href="#"><button class="social-btn">📷 Instagram</button></a>
-                    <a href="#"><button class="social-btn">💼 LinkedIn</button></a>
+                    <h4>@Localizer["FooterFollowUs"]</h4>
+                    <a href="#"><button class="social-btn">📷 @Localizer["FooterInstagram"]</button></a>
+                    <a href="#"><button class="social-btn">💼 @Localizer["FooterLinkedIn"]</button></a>
                 </div>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025 - JS_Services. All rights reserved.</p>
+            <p>@Localizer["FooterCopyright"]</p>
         </div>
     </footer>
-
-
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>
