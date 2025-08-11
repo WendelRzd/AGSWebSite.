@@ -1,0 +1,66 @@
+﻿@font-face {
+    font-family: 'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+#contato {
+    position: relative;
+    z-index: 2; /* fica acima da camada escura */
+    font-family: mont;
+    background-color: rgba(43, 43, 46, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 800px;
+}
+
+.container {
+    padding: 0;
+    margin: 0 auto;
+}
+
+
+.contact-background {
+    min-height: 100vh; /* ocupa a tela inteira */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('/img/Home/contato.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+    /* camada escura */
+    .contact-background::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5); /* 0.5 = 50% opacidade */
+        z-index: 1;
+    }
+
+.botao {
+    color:white;
+    width: 180px;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    background-color: #2B2B2E;
+    border-color: white
+}
+
+    .botao:hover {
+        background-color: white;
+        color: #034863;
+        border-color: #034863;
+    }
