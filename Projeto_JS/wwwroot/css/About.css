@@ -44,6 +44,57 @@ html, body {
     text-align: center;
 }
 
+/* ALTERAÇAÕ - 11/08 */
+
+@font-face {
+    font-family: 'mont';
+    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+#gallery > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 20px;
+    box-shadow:;
+}
+
+/* Ajusta tamanho das imagens */
+.img-card img {
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Legenda abaixo da imagem */
+.img-caption {
+    font-family: mont;
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.img-card {
+    transition: box-shadow 0.3s ease;
+}
+
+    .img-card:hover {
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+
+/* ALTERAÇÃO 11/08 */
+
+
+
+
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 767.98px) {
