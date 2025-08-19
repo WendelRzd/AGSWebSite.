@@ -2,7 +2,6 @@
     --primary-color: #0072CE;
     --hover-blue: #cce4f7;
     --overlay-color: rgba(0, 0, 0, 0.1);
-   
 }
 
 html, body {
@@ -14,21 +13,35 @@ html, body {
 
 /* ---------------- Hero Sections (Headers) ---------------- */
 
-.heroAbout,
 .heroCulture,
-.heroLeadership
- {
+.heroLeadership,
+.heroAbout .image-container {
+    position: relative;
     width: 100vw;
     height: 40vh;
+    margin: auto;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: white;
-    position: relative;
 }
 
-.heroAbout {
-    background-image: url('/img/About/Aboutheader.png');
+.background-img {
+    width: 100%;
+    display: block;
+    height: 40vh;
+}
+
+.text-overlay {
+    position: absolute;
+    bottom: 20px; /* Distância do fundo */
+    left: 20px; /* Distância da esquerda */
+    transform: none; /* Remove o centralizador */
+
+    color: white;
+    text-align: left;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.1); /* Fundo escuro translúcido */
+    border-radius: 8px;
 }
 
 .heroCulture {
