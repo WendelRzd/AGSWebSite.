@@ -103,46 +103,48 @@
     </button>
 </div>
 
-<!-------------------------------------------------------------------------------->
-<!-- SEÇÃO 2 -->
-<section class="services-grid py-5">
-    <div class="container">
-        <h2 class="grid-title text-center mb-5">@Localizer["ServicesTitle"]</h2>
-        <div class="grid-wrapper mb-4">
+<!--------------------------------------- SEÇÃO 2 --------------------------------------------->
 
-            <a class="grid-item">
-                <img src="/img/Home/ServiceSand.png" alt="@Localizer["ServiceSand"]" />
-                <p>@Localizer["ServiceSand"]</p>
-            </a>
 
-            <a class="grid-item">
-                <img src="/img/Home/serviceSeafloor.png" alt="@Localizer["ServiceSeafloor"]" />
-                <p>@Localizer["ServiceSeafloor"]</p>
-            </a>
-
-            <a class="grid-item">
-                <img src="/img/Home/serviceBeach.png" alt="@Localizer["ServiceBeach"]" />
-                <p>@Localizer["ServiceBeach"]</p>
-            </a>
-
-            <a class="grid-item">
-                <img src="/img/Home/serviceProject.png" alt="@Localizer["ServiceProject"]" />
-                <p>@Localizer["ServiceProject"]</p>
-            </a>
-
-            <a class="grid-item">
-                <img src="/img/Home/serviceGeoc.png" alt="@Localizer["ServiceGeotech"]" />
-                <p>@Localizer["ServiceGeotech"]</p>
-            </a>
-
-            <a class="grid-item">
-                <img src="/img/Home/servicehazard.png" alt="@Localizer["ServiceGeoCorridor"]" />
-                <p>@Localizer["ServiceGeoCorridor"]</p>
-            </a>
-
+<section class="about-services">
+    <!-- Parte 1: Texto ocupando toda a largura -->
+    <div class="sec2ags px-4 py-5">
+        <div class="container">
+            <p>
+                <strong style="color: orange;">Applied Geoscience and Coastal Solutions (AGS)</strong> is a woman-owned, Florida-based
+                geoscience firm founded by coastal and marine specialists with deep experience across state,
+                federal, and private projects in the US. We partner with engineering firms and agencies to deliver
+                independent, defensible data—from desktop studies through offshore acquisition, data
+                processing and analysis to permitting—so projects move forward with clarity and confidence.
+                AGS maintains a clear focus: science-first consulting that restores, manages, and protects
+                resources and infrastructure.
+            </p>
         </div>
-        <div class="text-center">
-            <a class="btn btn-light news w-100" asp-controller="Services" asp-action="Index">@Localizer["BtnReadAllServices"]</a>
+    </div>
+
+    <!-- Parte 2: Our Services + Vídeo -->
+    <div class="sec2service container py-5">
+        <div class="row align-items-center">
+            <!-- Coluna Esquerda: Lista -->
+            <div class="col-md-6">
+                <h3 class="section-subheading text-warning">Our Services</h3>
+                <ul class="service-list mt-3">
+                    <li>Geotechnical Support</li>
+                    <li>Geophysical & Hydrographic Support</li>
+                    <li>Hazard & Utility Support</li>
+                    <li>Data Management & GIS Support</li>
+                    <li>Sand Search & Environmental Support</li>
+                    <li>Permitting Support</li>
+                </ul>
+            </div>
+
+            <div class="col-md-6">
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="~/img/Home/video_onda2.mp4" type="video/mp4" />
+                    </video>
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -150,30 +152,47 @@
 <!-------------------------------------------------------------------------------->
 <!-- SEÇÃO 3 -->
 
-<section class="py-5 latest-news-section">
+<section class="projects-section pt-1 pb-5">
     <div class="container">
-        <h2 class="text-center mb-5 fw-bold">@Localizer["ProjectsTitle"]</h2>
+        <h2 class="projects-title">RELATED PROJECTS</h2>
 
-        <div class="news-card mb-4">
-            <img src="/img/Home/project1.jpg" alt="@Localizer["Project1Title"]">
-            <div class="news-overlay">
-                <h5>@Localizer["Project1Title"]</h5>
-                <p>@Localizer["Project1Description"]</p>
-                <span>@Localizer["Project1Date"]</span>
+        <div class="row g-4 justify-content-center">
+            <!-- Projeto 1 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="project-card fixed-layout">
+                    <img src="/img/Home/project1.jpg" alt="Project 1" class="project-img">
+                    <div class="project-info">
+                        <span class="project-category">REMEDIATION & TECHNICAL SOLUTIONS</span>
+                        <h5 class="project-title">Air Quality Compliance Program for a National Retailer</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="project-card fixed-layout">
+                    <img src="/img/Home/project2.jpg" alt="Project 2" class="project-img">
+                    <div class="project-info">
+                        <span class="project-category">ENVIRONMENTAL COMPLIANCE & CONSULTING</span>
+                        <h5 class="project-title">EHS Consulting Services for Confidential National Retailer</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="project-card fixed-layout">
+                    <img src="/img/Home/project2.jpg" alt="Project 3" class="project-img">
+                    <div class="project-info">
+                        <span class="project-category">SUSTAINABLE RETAIL INDEX</span>
+                        <h5 class="project-title">EHS Manual Development for Retailer Client</h5>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <div class="news-card mb-4">
-            <img src="/img/Home/project2.jpg" alt="@Localizer["Project2Title"]">
-            <div class="news-overlay">
-                <h5>@Localizer["Project2Title"]</h5>
-                <p>@Localizer["Project2Description"]</p>
-                <span>@Localizer["Project2Date"]</span>
-            </div>
-        </div>
-
-        <div class="text-center">
-            <a class="btn btn-light news w-100" asp-controller="Projects" asp-action="Index">@Localizer["BtnReadAllProjects"]</a>
+        <div class="text-center mt-4">
+            <a href="/projects" class="btn btn-projects">VIEW ALL PROJECTS</a>
         </div>
     </div>
 </section>

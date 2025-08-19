@@ -1,0 +1,95 @@
+﻿/* === OUR CULTURE SECTION === */
+.culture-section {
+    font-family: 'mont', sans-serif;
+    line-height: 1.7;
+    color: #333;
+}
+
+    /* TITLES */
+    .culture-section h2 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #034863;
+    }
+
+    .culture-section h4 {
+        font-size: 1.4rem;
+        font-weight: bold;
+        margin-top: 2rem;
+        color: #034863;
+    }
+
+    /* PARAGRAPHS */
+    .culture-section p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+/* ICON GRID */
+.culture-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+    margin: 2rem 0;
+    gap: 1.5rem;
+}
+
+    .culture-icons .icon-item {
+        flex: 1 1 calc(20% - 1rem);
+        max-width: 120px;
+    }
+
+    .culture-icons img {
+        height: 100px;
+        object-fit: contain;
+        margin-bottom: 0.5rem;
+    }
+
+/* SIDEBAR BOX */
+.sidebar-info {
+    background-color: transparent; /* remove fundo externo */
+    padding: 0; /* remove padding externo */
+    height: 100%;
+}
+
+    /* Caixa interna com destaque */
+    .sidebar-info .inner-box {
+        background-color: #ea9612; /* azul AGS */
+        color: white;
+        border-radius: 40px;
+        padding: 2rem;
+    }
+
+        .sidebar-info .inner-box h5 {
+            font-size: 1.2rem;
+            color: #034863; /* azul AGS */
+            font-weight: bold;
+        }
+
+        .sidebar-info .inner-box p {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+    .culture-icons {
+        justify-content: center;
+    }
+
+        .culture-icons .icon-item {
+            flex: 1 1 30%;
+        }
+}
+
+@media (max-width: 576px) {
+    .culture-icons .icon-item {
+        flex: 1 1 45%;
+    }
+
+    .sidebar-info {
+        margin-top: 2rem;
+    }
+}

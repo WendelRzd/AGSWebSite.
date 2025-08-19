@@ -108,20 +108,24 @@ html, body {
             color: #fff;
         }
 
-/* Botões sociais */
 .social-btn {
-    background-color: #444;
-    border: none;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 8px;
+    display: inline-block;
+    padding: 6px;
+    border-radius: 6px;
+    background-color: transparent; /* pode ajustar se quiser fundo */
     cursor: pointer;
-    font-size: 14px;
+    transition: background-color 0.3s ease;
 }
 
     .social-btn:hover {
-        background-color: #666;
+        background-color: #0077b5; /* azul LinkedIn no hover */
     }
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    display: block;
+}
 
 /* Linha inferior */
 .footer-bottom {
