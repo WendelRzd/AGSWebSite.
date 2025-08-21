@@ -105,6 +105,12 @@ html, body {
 
 /* ALTERAÇÃO 11/08 */
 
+#wwd{
+    font-family:mont;
+    background-color:rgba(0,0,0,0.6);
+    border-radius:5px;
+}
+
 
 
 
@@ -114,4 +120,5 @@ html, body {
     .py-5.bg-light img.mb-3 {
         height: 60px;
     }
+
 }
