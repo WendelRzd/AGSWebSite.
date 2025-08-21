@@ -17,13 +17,14 @@ builder.Services.AddTransient<IEmailSender, EmailSender>();
 
 var app = builder.Build();
 
-// Define cultures supported
+// Supported cultures
 var supportedCultures = new[]
 {
     new CultureInfo("en"),
     new CultureInfo("pt-BR")
 };
 
+// Localization options
 var localizationOptions = new RequestLocalizationOptions
 {
     DefaultRequestCulture = new RequestCulture("en"),
@@ -31,7 +32,11 @@ var localizationOptions = new RequestLocalizationOptions
     SupportedUICultures = supportedCultures
 };
 
-// Apply localization settings
+// Limpar os provedores padrão e usar apenas os que você quer (query string e cookie)
+localizationOptions.RequestCultureProviders.Clear();
+localizationOptions.RequestCultureProviders.Add(new QueryStringRequestCultureProvider());
+localizationOptions.RequestCultureProviders.Add(new CookieRequestCultureProvider());
+
 app.UseRequestLocalization(localizationOptions);
 
 // Configure the HTTP request pipeline
@@ -43,9 +48,6 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 app.UseStaticFiles();
-
-
-
 app.UseRouting();
 app.UseAuthorization();
 

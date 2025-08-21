@@ -51,6 +51,43 @@ html, body {
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
+/* ---------------linguagem--------------*/
+
+.language-selector {
+    margin: 10px;
+}
+
+    .language-selector .btn {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        font-size: 16px;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+
+        .language-selector .btn:hover {
+            background-color: #0056b3;
+        }
+
+    .language-selector .dropdown-menu {
+        min-width: 160px;
+        border-radius: 6px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .language-selector .dropdown-item {
+        font-size: 15px;
+        padding: 10px 20px;
+        transition: background-color 0.2s ease;
+    }
+
+        .language-selector .dropdown-item:hover {
+            background-color: #f1f1f1;
+        }
+
+
 /* ---------------- Rodapé ---------------- */
 
 .footer {
