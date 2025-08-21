@@ -184,6 +184,14 @@
 }
 
 
+#titulos {
+    padding: 1rem;
+    border-radius: 1rem;
+    font-family: mont;
+    color: #FFA500;
+    background-color: rgba(0, 0, 0, 0.6)
+}
+
 
 
 /* ===================== SECTION PADDING ===================== */
