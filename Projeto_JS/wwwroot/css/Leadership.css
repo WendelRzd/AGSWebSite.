@@ -1,12 +1,20 @@
-﻿.img-card {
+﻿.textleader {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    padding: 0 8rem;
+}
+
+.img-card {
     position: relative;
     overflow: hidden;
     cursor: pointer;
     border-radius: 8px;
-    width: 250px;       /* largura fixa */
-    height: 300px;      /* altura fixa */
+    width: 250px; /* largura fixa */
+    height: 300px; /* altura fixa */
     margin: 10px;
-  }
+}
 
   /* Imagem cobrindo todo container */
   .img-card img {
@@ -36,100 +44,77 @@
     user-select: none;
   }
 
-/* ================================ */
+/* ================= modais =============== */
 
-.custom-modal-body {
+/* =================== Modais =================== */
+
+.custom-modal {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 3rem;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    max-width: 900px;
+}
+
+.modal-body {
     display: flex;
-    padding: 20px;
-    gap: 20px;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
 }
 
-.img-container {
-    width: 40%;
-    min-width: 250px;
-    border: 3px solid #000;
+.profile-card .img-wrapper {
+    position: relative;
+    width: 220px;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
-    .img-container img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
+.profile-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
-.info-container {
+.name-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.info {
     flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+    text-align: left;
 }
 
-    .info-container h1,
-    .info-container h4,
-    .info-container ul {
-        border: 2px solid #000;
-        padding: 10px;
-        margin: 0;
-    }
-
-    .info-container h1 {
-        font-size: 1.6rem;
-        font-weight: bold;
-    }
-
-    .info-container h4 {
-        font-size: 1.2rem;
-    }
-
-    .info-container ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-        flex: 1;
-    }
-
-        .info-container ul li {
-            padding: 10px;
-        }
-
-            .info-container ul li span {
-                display: block;
-            }
-
-.mt-3 {
-    margin-top: auto;
+.position-title {
+    font-size: 1.5rem;
+    color: #00569C;
+    margin-bottom: 1rem;
 }
-
-/* Responsivo */
-@media (max-width: 768px) {
-    .custom-modal-body {
-        flex-direction: column;
-    }
-
-    .img-container, .info-container {
-        width: 100%;
-    }
-
-        .img-container img {
-            height: auto;
-        }
-}
-
 
 .custom-close {
     position: absolute;
-    top: -10px;
-    right: -10px;
+    top: 10px;
+    right: 10px;
     background-color: red;
     color: white;
     border: none;
-    font-size: 20px;
+    font-size: 30px;
     font-weight: bold;
     width: 30px;
     height: 30px;
     border-radius: 50%;
     cursor: pointer;
-    z-index: 1056; /* maior que o modal */
-    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    z-index: 1056;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.7);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -139,3 +124,23 @@
     .custom-close:hover {
         background-color: darkred;
     }
+
+/* ============ Responsivo ============ */
+@media (max-width: 768px) {
+    .modal-body {
+        flex-direction: column;
+        padding: 1.5rem !important;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-card {
+        margin-bottom: 1.5rem;
+        display: flex;
+        justify-content: center;
+    }
+
+    .info {
+        text-align: center;
+    }
+}

@@ -8,12 +8,10 @@
 
 #titulonews {
     font-family: mont;
-    margin-top: 0;
-    margin-bottom: 1rem;
-    background-color: #2B2B2E;
     border-radius: 20px;
     padding: 15px;
-    color: white;
+    color: orange;
+    font-size: 3.5rem;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
@@ -23,7 +21,12 @@
 }
 
 
-
+.container p {
+    font-family: mont;
+    font-size: 1.2rem;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
 
 
 .latest-news-section {
@@ -183,17 +186,6 @@
     background-color: #00f2ff;
 }
 
-
-#titulos {
-    padding: 1rem;
-    border-radius: 1rem;
-    font-family: mont;
-    color: #FFA500;
-    background-color: rgba(0, 0, 0, 0.6)
-}
-
-
-
 /* ===================== SECTION PADDING ===================== */
 .latest-news-section {
     padding-top: 2rem;
@@ -227,31 +219,44 @@
 /* ===================== OVERLAY CONTENT ===================== */
 .news-overlay {
     position: absolute;
-    bottom: 0;
+    top: 0;
     left: 0;
     padding: 2rem;
     width: 100%;
-    color: white;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    height: 100%;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: orange;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
     transition: background 0.3s ease;
 }
 
+
     .news-overlay h5 {
-        font-size: 1.75rem;
+        font-size: 2.15rem;
         font-weight: 700;
+        color: orange;
         margin-bottom: 0.5rem;
     }
 
     .news-overlay p {
-        font-size: 1rem;
+        font-size: 1.1rem;
         margin-bottom: 0.75rem;
         max-width: 600px;
+        color: orange;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.4s ease, transform 0.4s ease;
     }
+.news-card:hover .news-overlay p {
+    opacity: 1;
+    transform: translateY(0);
+}
 
-    .news-overlay span {
-        font-size: 0.875rem;
-        opacity: 0.9;
-    }
 
 /* ===================== BUTTON ===================== */
 .news {
@@ -318,7 +323,7 @@
     background: #fff;
     max-width: 900px;
     width: 100%;
-    border-radius: 12px;
+    border-radius: 50px;
     padding: 20px;
     position: relative;
     animation: fadeIn 0.3s ease-in-out;
@@ -339,6 +344,10 @@
         color: #333;
         line-height: 1.6;
     }
+
+.modal-heading {
+    color: orange;
+}
 
 /* Botão fechar */
 .modal-close {

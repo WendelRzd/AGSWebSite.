@@ -2,10 +2,6 @@
 
 <div>
 
-    <!-- MAPA futurista -->
-    <!-- Ícone ou marcador no centro -->
-
-
     <section class="py-5 latest-news-section">
 
         <div class="map-container">
@@ -18,7 +14,6 @@
                         Base Operacional
                         <p>Iniciada em #2019</p>
                     </div>
-
                 </div>
 
                 <div class="map-point project" style="top: 55%; left: 40%;" data-target="section2">
@@ -39,45 +34,84 @@
             </div>
         </div>
 
-
-
-
         <div class="container">
-            <h2 id="titulonews" class="text-center mb-5 fw-bold">LATEST PROJECT</h2>
+            <h2 id="titulonews" class="text-start mb-5 fw-bold">What We Do</h2>
 
-            <div class="news-card mb-4" id="section1">
+            <p class="mb-4">
+                At AGS, we provide expert scientific support for coastal, marine, and geotechnical projects. We
+                collect, process, and interpret high-quality data to help our clients make informed decisions. From
+                offshore geophysical surveys, geotechnical investigations, and utility mapping to hazard
+                assessments, GIS data management, environmental studies, and permitting support, our solutions
+                are accurate, defensible, and tailored to the unique needs of every project. <strong><span style="color:orange">Our Services</span></strong>
+            </p>
+
+            <div class="news-card mb-4" id="section1"
+                 data-heading="Offshore & Land Survey Support Details"
+                 data-services="<strong>Services:</strong><br />Geophysical surveys, geotechnical sampling, site assessments"
+                 data-applications="
+                    <ul>
+                        <li>Seafloor mapping</li>
+                        <li>Environmental monitoring</li>
+                        <li>Infrastructure planning</li>
+                    </ul>"
+            >
                 <img src="~/img/Project/project1.JPG" alt="News 1">
-                <div class="news-overlay" >
-                    <h5 id="titulos">Centro Operacional</h5>
-                    <p>AGS joins forces with key players to expand infrastructure initiatives globally.</p>
-                    <span>July 2025</span>
+                <div class="news-overlay">
+                    <h5>OFFSHORE & LAND SURVEY SUPPORT</h5>
+                    <p>High-resolution geophysical and geotechnical surveys to map, sample,</p>
+                    <p>and evaluate surface and subsurface conditions.</p>
                 </div>
             </div>
 
-            <div class="news-card mb-4">
+            <div class="news-card mb-4"
+                 data-heading="Geospatial Data Management Details"
+                 data-services="<strong>Services:</strong><br />Data processing, GIS mapping, database management"
+                 data-applications="
+                    <ul>
+                        <li>Agency reporting</li>
+                        <li>Data visualization</li>
+                        <li>Custom mapping solutions</li>
+                    </ul>"
+            >
                 <img src="~/img/Project/projetct2.JPG" alt="News 2">
                 <div class="news-overlay">
-                    <h5 id="titulos">A Guide to GIS + AI</h5>
-                    <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
-                    <span>June 2025</span>
+                    <h5>GEOSPATIAL DATA MANAGEMENT</h5>
+                    <p>Transforming complex datasets into clear, agency-ready</p>
+                    <p>deliverables.</p>
                 </div>
             </div>
 
-            <div class="news-card mb-4" id="section2">
-                <img src="~/img/Project/project3.JPG" alt="News 2">
+            <div class="news-card mb-4" id="section2"
+                  data-heading="Data Processing & Analysis Details"
+                 data-services="<strong>Services:</strong><br />Data cleaning, statistical analysis, reporting"
+                 data-applications="
+                    <ul>
+                        <li>Research support</li>
+                        <li>Regulatory compliance</li>
+                        <li>Custom analytics</li>
+                    </ul>"
+            >
+                <img src="~/img/Project/project3.JPG" alt="News 3">
                 <div class="news-overlay">
-                    <h5 id="titulos">Laboratório Geo</h5>
-                    <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
-                    <span>June 2025</span>
+                    <h5>DATA PROCESSING & ANALYSIS</h5>
+                    <p>From raw data to defensible results, you can trust</p>
                 </div>
             </div>
 
-            <div class="news-card mb-4">
-                <img src="~/img/Project/projetc4.JPG" alt="News 2">
+            <div class="news-card mb-4"
+                data-heading="Project Management & Permitting Details"
+                 data-services="<strong>Services:</strong><br />Permit applications, coordination, schedule tracking"
+                 data-applications="
+                    <ul>
+                        <li>Coastal infrastructure</li>
+                        <li>Environmental compliance</li>
+                        <li>Municipal coordination</li>
+                    </ul>"
+            >
+                <img src="/img/Project/projetc4.JPG" alt="News 4">
                 <div class="news-overlay">
-                    <h5 id="titulos">A Guide to GIS + AI</h5>
-                    <p>Our geospatial experts explore how artificial intelligence is reshaping mapping solutions.</p>
-                    <span>June 2025</span>
+                    <h5>PROJECT MANAGEMENT & PERMITTING</h5>
+                    <p>Seamless coordination from planning through delivery</p>
                 </div>
             </div>
 
@@ -92,12 +126,16 @@
         <img id="modalImage" src="" alt="Project Image">
         <h3 id="modalTitle"></h3>
         <p id="modalDescription"></p>
+
+        <!-- Conteúdo dinâmico adicional -->
+        <div id="modalExtraContent"></div>
+
         <small id="modalDate"></small>
     </div>
 </div>
 
-
 <script>
+    // Rola para o ponto do mapa correspondente
     document.querySelectorAll('.map-point').forEach(point => {
         point.addEventListener('click', () => {
             const targetId = point.getAttribute('data-target');
@@ -108,38 +146,43 @@
         });
     });
 
+    // Modal de projeto
     const modal = document.getElementById('projectModal');
     const modalImage = document.getElementById('modalImage');
     const modalTitle = document.getElementById('modalTitle');
     const modalDescription = document.getElementById('modalDescription');
     const modalDate = document.getElementById('modalDate');
     const modalClose = document.getElementById('modalClose');
+    const modalExtra = document.getElementById('modalExtraContent');
 
     document.querySelectorAll('.news-card').forEach(card => {
         card.addEventListener('click', () => {
-            const imgSrc = card.querySelector('img').src;
-            const title = card.querySelector('h5').innerText;
-            const description = card.querySelector('p').innerText;
-            const date = card.querySelector('span').innerText;
+            const imgSrc = card.querySelector('img')?.src || '';
+            const title = card.dataset.title || '';
+            const description = card.dataset.description || '';
+            const services = card.dataset.services || '';
+            const applications = card.dataset.applications || '';
+            const heading = card.dataset.heading || '';
+            const date = card.dataset.date || '';
 
             modalImage.src = imgSrc;
             modalTitle.innerText = title;
             modalDescription.innerText = description;
-            modalDate.innerText = date;
 
+            modalExtra.innerHTML = `
+                <h2 class="modal-heading">${heading}</h2>
+                <p>${services}</p>
+                <p><strong>Applications:</strong><br />${applications}</p>
+            `;
+
+            modalDate.innerText = date;
             modal.classList.add('active');
         });
     });
 
-    modalClose.addEventListener('click', () => {
-        modal.classList.remove('active');
-    });
-
-    // Fechar clicando fora do conteúdo
+    // Fechar o modal
+    modalClose.addEventListener('click', () => modal.classList.remove('active'));
     modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            modal.classList.remove('active');
-        }
+        if (e.target === modal) modal.classList.remove('active');
     });
-
 </script>
