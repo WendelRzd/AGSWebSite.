@@ -13,6 +13,8 @@ html, body {
 
 /* ---------------- Hero Sections (Headers) ---------------- */
 
+
+
 .heroCulture,
 .heroLeadership,
 .heroAbout .image-container {
@@ -23,35 +25,57 @@ html, body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    overflow: hidden; /* Garante que o overlay não ultrapasse os limites */
 }
 
+    /* Overlay gradiente escuro na metade esquerda */
+    .heroCulture::before,
+    .heroLeadership::before,
+    .heroAbout .image-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 35%, transparent 100%);
+        z-index: 1;
+    }
+
+/* Imagem */
 .background-img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
-    height: 40vh;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .text-overlay {
     position: absolute;
-    bottom: 20px; /* Distância do fundo */
-    left: 20px; /* Distância da esquerda */
-    transform: none; /* Remove o centralizador */
-
-    color: white;
+    bottom: 20px;
+    left: 20px;
     text-align: left;
     padding: 1rem;
-    background-color: rgba(0, 0, 0, 0.1); /* Fundo escuro translúcido */
     border-radius: 8px;
+    color: white;
+    z-index: 2;
+    /* Animação */
+    opacity: 0;
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.5s; /* atraso opcional */
 }
-
-.heroCulture {
-    background-image: url('/img/About/CultureHeader.jpg');
-}
-
-.heroLeadership {
-    background-image: url('/img/About/LeadershipHeader.jpg');
-}
-
 
 .bloco2 {
     text-align: center;

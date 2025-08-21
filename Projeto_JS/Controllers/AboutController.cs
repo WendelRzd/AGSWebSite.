@@ -13,11 +13,14 @@ namespace Projeto_JS.Controllers
                 ("About", "img") => "_AboutImg",
                 ("About", "text") => "_AboutText",
 
+                ("Leadership", "img") => "_LeadershipImg",
+                ("Leadership", "text") => "_LeadershipText",
+
                 ("Culture", "img") => "_CultureImg",
                 ("Culture", "text") => "_CultureText",
 
-                ("Leadership", "img") => "_LeadershipImg",
-                ("Leadership", "text") => "_LeadershipText",    
+                ("Mission", "img") => "_MissionImg",
+                ("Mission", "text") => "_MissionText",
                 _ => null
             };
 
