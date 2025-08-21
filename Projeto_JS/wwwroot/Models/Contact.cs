@@ -27,6 +27,7 @@ namespace Projeto_JS.wwwroot.Models
 
         [Required]
         public string Location { get; set; }
+        public string Subject { get; set; }
 
         public string Comments { get; set; }
     }

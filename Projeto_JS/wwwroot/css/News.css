@@ -6,16 +6,38 @@
     font-style: normal;
 }
 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* opcional: dá um efeito de leve subida */
+    }
 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
-#titulonews2 {
+.inicio1, .inicio2 {
+    opacity: 0;
+    animation: fadeIn 6.2s ease forwards;
+    color: orange;
+    font-size: 3.5rem;
+}
+
+.inicio1 {
+    padding: 0 5rem;
+    animation-delay: 0.4s;
+}
+
+.inicio2 {
+    padding: 0 11rem;
+    animation-delay: 1.3s;
+}
+
+.text-secondary {
     font-family: mont;
-    margin-top: 0;
-    margin-bottom: 1rem;
-    background-color: #2B2B2E;
-    border-radius: 20px;
-    padding: 15px;
-    color: white;
+    color: orange;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 

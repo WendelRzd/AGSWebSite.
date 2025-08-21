@@ -42,6 +42,7 @@ public class ContactController : Controller
         body.AppendLine($"<strong>Address 2:</strong> {model.Address2}<br>");
         body.AppendLine($"<strong>City:</strong> {model.City}<br>");
         body.AppendLine($"<strong>Location:</strong> {model.Location}<br>");
+        body.AppendLine($"<strong>Subject:</strong> {model.Subject}<br>");
         body.AppendLine($"<strong>Comments:</strong><br>{model.Comments}");
 
         await _emailSender.SendEmailAsync(
