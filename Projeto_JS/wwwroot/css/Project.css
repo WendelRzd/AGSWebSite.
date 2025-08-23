@@ -1,46 +1,15 @@
-﻿@font-face {
-    font-family: 'mont';
-    src: url(/fonts/Montserrat-VariableFont_wght.ttf) format('opentype'), url(/fonts/Montserrat-VariableFont_wght.ttf) format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-
-#titulonews {
-    font-family: mont;
-    border-radius: 20px;
-    padding: 15px;
-    color: orange;
-    font-size: 3.5rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-
-.latest-news-section .container {
-    padding: 0;
-    margin: 0 auto;
-}
-
-
-.container p {
-    font-family: mont;
-    font-size: 1.2rem;
-    color: #fff;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
-}
-
-
-.latest-news-section {
+﻿.latest-news-section {
     position: relative;
     width: 100vw;
     margin-left: calc(-50vw + 50%);
-    padding: 0;
+    margin-top: 2rem;
+    padding: 1rem;
     background-image: url('/img/Project/backgroundpage.jpg'); /* caminho ajustado */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     z-index: 1;
 }
-
 
     .latest-news-section::before {
         content: "";
@@ -53,46 +22,17 @@
         z-index: -1;
     }
 
-
-
-
-
-.map-title {
-    font-weight: bold;
-    font-size: 2rem;
-    color: #0ff;
-    text-shadow: 1px 1px 6px rgba(0, 255, 255, 0.6);
-    font-family:mont;
-}
-
-#titulonews{
-    font-family: mont;
-}
-
-.info-block {
-    background-color: #f8f9fa;
-    transition: transform 0.3s ease;
-}
-
-    .info-block:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 4px 20px rgba(0, 123, 255, 0.2);
-    }
-
-/* =========================================================== */
-
 .map-container {
     position: relative;
     width: 70%;
-    padding: 3rem 0;
-    max-width: 800px;
+    max-width: 600px;
     margin: auto;
 }
 
 .map-wrapper {
     position: relative;
     overflow: hidden;
-    border-radius: 50%;
+    border-radius: 30%;
     transition: transform 0.4s ease;
 }
 
@@ -100,11 +40,11 @@
         width: 100%;
         height: auto;
         display: block;
-        transition: transform 0.4s ease;
+        transition: transform 0.7s ease;
     }
 
 .map-container:hover .map-wrapper img {
-    transform: scale(1.05);
+    transform: scale(1.03);
 }
 
 /* Pontos no mapa */
@@ -116,13 +56,7 @@
     cursor: pointer;
     z-index: 5;
 }
-
-    /* Cores específicas */
-    .map-point.base {
-        background-color: orange;
-    }
-
-    .map-point.project {
+     .map-point.project {
         background-color: #00f2ff;
     }
 
@@ -147,227 +81,28 @@
     opacity: 1;
 }
 
-/* Legenda */
-.map-legend {
-    position: absolute;
-    top: 50%;
-    right: -160px;
-    transform: translateY(-50%);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-}
+/*===========================================================================================*/
 
-.map-container:hover .map-legend {
-    opacity: 1;
-    pointer-events: auto;
-}
-
-.legend-item {
+.video-section {
     display: flex;
-    align-items: center;
-    margin-bottom: 10px;
-    color: white;
-    font-size: 14px;
-}
-
-.legend-dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    margin-right: 8px;
-}
-
-.base-dot {
-    background-color: orange;
-}
-
-.project-dot {
-    background-color: #00f2ff;
-}
-
-/* ===================== SECTION PADDING ===================== */
-.latest-news-section {
-    padding-top: 2rem;
-    padding-bottom: 6rem;
-    background-color: white;
-}
-
-/* ===================== CARD WRAPPER ===================== */
-.news-card {
-    position: relative;
-    width: 100%;
-    height: 420px;
-    overflow: hidden;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease;
-}
-
-    .news-card:hover {
-        transform: scale(1.01);
-    }
-
-    /* ===================== BACKGROUND IMAGE ===================== */
-    .news-card img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-    }
-
-/* ===================== OVERLAY CONTENT ===================== */
-.news-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    padding: 2rem;
-    width: 100%;
-    height: 100%;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-align: center;
-    color: orange;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
-    transition: background 0.3s ease;
 }
 
-
-    .news-overlay h5 {
-        font-size: 2.15rem;
-        font-weight: 700;
-        color: orange;
-        margin-bottom: 0.5rem;
-    }
-
-    .news-overlay p {
-        font-size: 1.1rem;
-        margin-bottom: 0.75rem;
-        max-width: 600px;
-        color: orange;
-        opacity: 0;
-        transform: translateY(20px);
-        transition: opacity 0.4s ease, transform 0.4s ease;
-    }
-.news-card:hover .news-overlay p {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-
-/* ===================== BUTTON ===================== */
-.news {
-    background-color: #ffffff;
-    padding: 0.7rem 1.5rem;
-    border-radius: 0.5rem;
-    border: 1px solid #6c757d;
-    transition: all 0.3s ease;
-    font-weight: 500;
-}
-
-    .news:hover {
-        background-color: #e3e6ea;
-        border-color: #495057;
-        color: #034863;
-    }
-
-
-
-/* ===================== RESPONSIVE ===================== */
-@media (max-width: 768px) {
-    .news-card {
-        height: 300px;
-    }
-
-    .news-overlay {
-        padding: 1rem;
-    }
-
-        .news-overlay h5 {
-            font-size: 1.3rem;
-        }
-
-        .news-overlay p {
-            font-size: 0.95rem;
-        }
-
-}
-
-
-/* = ====================== == == = == = == =*/
-
-/* Modal full-screen */
-.project-modal {
-    display: none; /* escondido por padrão */
-    position: fixed;
-    top: 0;
-    left: 0;
+.video-container {
     width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,0.85);
-    z-index: 9999;
-    overflow-y: auto;
-    padding: 40px 20px;
-}
-
-    .project-modal.active {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-.project-modal-content {
-    background: #fff;
-    max-width: 900px;
-    width: 100%;
-    border-radius: 50px;
-    padding: 20px;
+    max-width: 1200px;
     position: relative;
-    animation: fadeIn 0.3s ease-in-out;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
-    .project-modal-content img {
+    .video-container video {
         width: 100%;
-        border-radius: 8px;
-        margin-bottom: 20px;
+        height: auto;
+        display: block;
+        border: none;
+        border-radius: 12px;
+        outline: none;
     }
-
-    .project-modal-content h3 {
-        margin-bottom: 10px;
-        color: #003c50;
-    }
-
-    .project-modal-content p {
-        color: #333;
-        line-height: 1.6;
-    }
-
-.modal-heading {
-    color: orange;
-}
-
-/* Botão fechar */
-.modal-close {
-    position: absolute;
-    top: 15px;
-    right: 20px;
-    font-size: 2rem;
-    font-weight: bold;
-    color: #333;
-    cursor: pointer;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: scale(0.9);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}

@@ -1,77 +1,159 @@
 ﻿<link rel="stylesheet" href="~/css/Services.css" asp-append-version="true" />
 
-<div class="custom-service-section">
-    <div class="container">
+<div>
 
-        <h1>SERVICES</h1>
-        <h6>We’d love to hear from you</h6>
-        <span>Fill out the form below and we’ll get back to you shortly.</span>
+    <section class="py-5 latest-news-section">
 
-        <div class="service-block">
-            <img src="~/img/Service/Sand_Sediment.jpeg" alt="Sand Sediment">
-            <div class="service-text">
-                <h5>Why reach out?</h5>
-                <p>
-                    Our experts are here to support your coastal and geoscience projects with innovative solutions tailored to your needs.
-                    Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
-                </p>
+        <div class="container">
+            <h2 id="titulonews" class="text-start mb-5 fw-bold">What We Do</h2>
+
+            <p class="mb-4">
+                At AGS, we provide expert scientific support for coastal, marine, and geotechnical projects. We
+                collect, process, and interpret high-quality data to help our clients make informed decisions. From
+                offshore geophysical surveys, geotechnical investigations, and utility mapping to hazard
+                assessments, GIS data management, environmental studies, and permitting support, our solutions
+                are accurate, defensible, and tailored to the unique needs of every project. <strong><span style="color:orange">Our Services</span></strong>
+            </p>
+
+            <div class="news-card mb-4" id="section1"
+                 data-heading="Geophysical & Hydrographic Support"
+                 data-services="<strong>Services:</strong><br />Sub-bottom profiling, sidescan sonar surveys, marine magnetometer surveys, bathymetric surveys, data collection, processing & analysis"
+                 data-applications="
+                    <ul>
+                        <li>Offshore sand search & borrow area delineation</li>
+                        <li>Habitat mapping for environmental permitting</li>
+                        <li>Subsurface feature detection for pipeline/cable routing</li>
+                        <li>Dredging and navigation channel assessments</li>
+                    </ul>"
+            >
+                <img src="~/img/Project/project1.JPG" alt="News 1">
+                <div class="news-overlay">
+                    <h5>Geophysical & Hydrographic Support</h5>
+                    <p>High-resolution geophysical and geotechnical surveys to map, sample,</p>
+                    <p>and evaluate surface and subsurface conditions.</p>
+                </div>
             </div>
-        </div>
 
-        <div class="service-block reverse">
-            <img src="~/img/Service/Seafloor_Harbor.jpeg" alt="Seafloor Harbor">
-            <div class="service-text">
-                <h5>Talk to our team</h5>
-                <p>
-                    Whether you’re starting a new project or just need expert advice, we’re ready to help. Let’s make a difference together.
-                </p>
+            <div class="news-card mb-4"
+                 data-heading="Geospatial Data Management Details"
+                 data-services="<strong>Services:</strong><br />Data processing, GIS mapping, database management"
+                 data-applications="
+                    <ul>
+                        <li>Agency reporting</li>
+                        <li>Data visualization</li>
+                        <li>Custom mapping solutions</li>
+                    </ul>"
+            >
+                <img src="~/img/Project/projetct2.JPG" alt="News 2">
+                <div class="news-overlay">
+                    <h5>GEOSPATIAL DATA MANAGEMENT</h5>
+                    <p>Transforming complex datasets into clear, agency-ready</p>
+                    <p>deliverables.</p>
+                </div>
             </div>
+
+            <div class="news-card mb-4" id="section2"
+                 data-heading="Data Processing & Analysis Details"
+                 data-services="<strong>Services:</strong><br />Data cleaning, statistical analysis, reporting"
+                 data-applications="
+                    <ul>
+                        <li>Research support</li>
+                        <li>Regulatory compliance</li>
+                        <li>Custom analytics</li>
+                    </ul>"
+            >
+                <img src="~/img/Project/project3.JPG" alt="News 3">
+                <div class="news-overlay">
+                    <h5>DATA PROCESSING & ANALYSIS</h5>
+                    <p>From raw data to defensible results, you can trust</p>
+                </div>
+            </div>
+
+            <div class="news-card mb-4"
+                 data-heading="Project Management & Permitting Details"
+                 data-services="<strong>Services:</strong><br />Permit applications, coordination, schedule tracking"
+                 data-applications="
+                    <ul>
+                        <li>Coastal infrastructure</li>
+                        <li>Environmental compliance</li>
+                        <li>Municipal coordination</li>
+                    </ul>"
+            >
+                <img src="/img/Project/projetc4.JPG" alt="News 4">
+                <div class="news-overlay">
+                    <h5>PROJECT MANAGEMENT & PERMITTING</h5>
+                    <p>Seamless coordination from planning through delivery</p>
+                </div>
+            </div>
+
         </div>
-    </div>
+    </section>
 </div>
 
-<!-- Modal atualizado -->
-<div class="modal fade" id="newsModal" tabindex="-1" aria-labelledby="newsModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-xl">
-        <div class="modal-content service-modal-content">
-            <div class="modal-header border-0">
-                <h5 class="modal-title fw-bold" id="newsModalLabel">More Information</h5>
-                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body" id="newsModalBody">
-                <!-- Conteúdo via JavaScript -->
-            </div>
-        </div>
+<!-- Modal -->
+<div class="project-modal" id="projectModal">
+    <div class="project-modal-content">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img id="modalImage" src="" alt="Project Image">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+
+        <!-- Conteúdo dinâmico adicional -->
+        <div id="modalExtraContent"></div>
+
+        <small id="modalDate"></small>
     </div>
 </div>
 
 <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const boxes = document.querySelectorAll('.service-block');
-        const modalBody = document.getElementById('newsModalBody');
-        const modal = new bootstrap.Modal(document.getElementById('newsModal'));
-
-        boxes.forEach(box => {
-            box.addEventListener('click', function () {
-                const title = box.querySelector('h5')?.innerText || 'More Information';
-                const text = box.querySelector('p')?.innerHTML || '';
-                const img = box.querySelector('img')?.getAttribute('src') || '';
-
-                document.getElementById('newsModalLabel').innerText = title;
-
-                modalBody.innerHTML = `
-                    <div class="row">
-                        <div class="col-md-6">
-                            <img src="${img}" class="img-fluid rounded mb-3" alt="Expanded Image">
-                        </div>
-                        <div class="col-md-6">
-                            <p>${text}</p>
-                        </div>
-                    </div>
-                `;
-
-                modal.show();
-            });
+    // Rola para o ponto do mapa correspondente
+    document.querySelectorAll('.map-point').forEach(point => {
+        point.addEventListener('click', () => {
+            const targetId = point.getAttribute('data-target');
+            const target = document.querySelector('#' + targetId);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
         });
+    });
+
+    // Modal de projeto
+    const modal = document.getElementById('projectModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDescription = document.getElementById('modalDescription');
+    const modalDate = document.getElementById('modalDate');
+    const modalClose = document.getElementById('modalClose');
+    const modalExtra = document.getElementById('modalExtraContent');
+
+    document.querySelectorAll('.news-card').forEach(card => {
+        card.addEventListener('click', () => {
+            const imgSrc = card.querySelector('img')?.src || '';
+            const title = card.dataset.title || '';
+            const description = card.dataset.description || '';
+            const services = card.dataset.services || '';
+            const applications = card.dataset.applications || '';
+            const heading = card.dataset.heading || '';
+            const date = card.dataset.date || '';
+
+            modalImage.src = imgSrc;
+            modalTitle.innerText = title;
+            modalDescription.innerText = description;
+
+            modalExtra.innerHTML = `
+                <h2 class="modal-heading">${heading}</h2>
+                <p>${services}</p>
+                <p><strong>Applications:</strong><br />${applications}</p>
+            `;
+
+            modalDate.innerText = date;
+            modal.classList.add('active');
+        });
+    });
+
+    // Fechar o modal
+    modalClose.addEventListener('click', () => modal.classList.remove('active'));
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('active');
     });
 </script>
