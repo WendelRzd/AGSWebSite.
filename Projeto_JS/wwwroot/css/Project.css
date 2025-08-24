@@ -2,7 +2,7 @@
     position: relative;
     width: 100vw;
     margin-left: calc(-50vw + 50%);
-    margin-top: 2rem;
+    margin-top: 5rem;
     padding: 1rem;
     background-image: url('/img/Project/backgroundpage.jpg'); /* caminho ajustado */
     background-size: cover;
@@ -22,68 +22,21 @@
         z-index: -1;
     }
 
-.map-container {
-    position: relative;
-    width: 70%;
-    max-width: 600px;
-    margin: auto;
-}
-
-.map-wrapper {
-    position: relative;
-    overflow: hidden;
-    border-radius: 30%;
-    transition: transform 0.4s ease;
-}
-
-    .map-wrapper img {
-        width: 100%;
-        height: auto;
-        display: block;
-        transition: transform 0.7s ease;
-    }
-
-.map-container:hover .map-wrapper img {
-    transform: scale(1.03);
-}
-
-/* Pontos no mapa */
-.map-point {
-    position: absolute;
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    cursor: pointer;
-    z-index: 5;
-}
-     .map-point.project {
-        background-color: #00f2ff;
-    }
-
-/* Tooltip opcional */
-.tooltip {
-    position: absolute;
-    bottom: 125%;
-    left: 50%;
-    transform: translateX(-50%);
-    background-color: #333;
-    color: white;
-    padding: 5px 8px;
-    border-radius: 4px;
-    white-space: nowrap;
-    font-size: 12px;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s;
-}
-
-.map-point:hover .tooltip {
-    opacity: 1;
+#us-map {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
 /*===========================================================================================*/
 
 .video-section {
+    border-top: 15px solid rgb(0, 0, 0);
+    padding: 1rem;
+    margin: 2rem 0;
     display: flex;
     justify-content: center;
     align-items: center;

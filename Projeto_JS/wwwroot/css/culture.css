@@ -1,27 +1,18 @@
 ﻿/* === OUR CULTURE SECTION === */
 .culture-section {
-    font-family: 'mont', sans-serif;
-    line-height: 1.7;
-    color: #002a5c;
+    color: #000000;
 }
 
     /* TITLES */
-    .culture-section h2 {
-        font-size: 2.5rem;
-        font-weight: bold;
-        color: #034863;
+    .culture-section h3 {
+        color: #002a5c;
+        font-size: 1.9rem;
     }
 
-    .culture-section h4 {
-        font-size: 1.4rem;
-        font-weight: bold;
-        margin-top: 2rem;
-        color: #034863;
-    }
 
     /* PARAGRAPHS */
     .culture-section p {
-        font-size: 1rem;
+        font-size: 1.3rem;
         margin-bottom: 1rem;
     }
 
@@ -55,21 +46,21 @@
 
     /* Caixa interna com destaque */
     .sidebar-info .inner-box {
-        background-color: #002a5c; /* azul AGS */
+        background-color: #002a5c;
         color: white;
-        border-radius: 5px;
-        padding: 2rem;
+        border-radius: 4px;
+        padding: 3rem;
     }
 
         .sidebar-info .inner-box h5 {
-            font-size: 1.2rem;
-            color: #ff6a00; /* azul AGS */
+            font-size: 1.7rem;
+            color: #ff6a00;
             font-weight: bold;
         }
 
         .sidebar-info .inner-box p {
             margin-top: 1rem;
-            font-size: 0.95rem;
+            font-size: 1.1rem;
             line-height: 1.6;
         }
 

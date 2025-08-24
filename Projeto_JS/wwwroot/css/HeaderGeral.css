@@ -1,0 +1,66 @@
+﻿/* ---------------- Hero Sections (Headers) ---------------- */
+
+.text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    text-align: left;
+    padding: 1rem;
+    border-radius: 8px;
+    color: white;
+    z-index: 2;
+    font-size: 2.75rem !important;
+    /* Animação */
+    opacity: 0;
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.5s;
+}
+
+.heroCulture,
+.heroLeadership,
+.heroAbout .image-container {
+    position: relative;
+    width: 100vw;
+    height: 40vh;
+    margin: auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden; /* Garante que o overlay não ultrapasse os limites */
+}
+
+    /* Overlay gradiente escuro na metade esquerda */
+    .heroCulture::before,
+    .heroLeadership::before,
+    .heroAbout .image-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 35%, transparent 100%);
+        z-index: 1;
+    }
+
+
+
+.background-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

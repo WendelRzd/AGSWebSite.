@@ -1,0 +1,17 @@
+﻿/* === OUR CULTURE SECTION === */
+.mission-section {
+    color: #000000;
+}
+
+    /* TITLES */
+    .mission-section h3 {
+        color: #002a5c;
+        font-size: 1.9rem;
+    }
+
+
+    /* PARAGRAPHS */
+    .mission-section p {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }

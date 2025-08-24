@@ -1,33 +1,62 @@
 ﻿<link rel="stylesheet" href="~/css/Project.css" asp-append-version="true" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 
 <div class="latest-news-section">
-<section class="py-5">
 
-    <div class="map-container">
-        <div class="map-wrapper">
-            <img src="~/img/Project/map1.png" alt="Mapa Futurista" class="map-full" />
+    <!-- Container do mapa -->
+    <div id="us-map" style="height: 500px; width: 100%;"></div>
 
-            <div class="map-point project" style="top: 55%; left: 40%;">
-                <div class="tooltip">Projeto A, dasdasdasdasdasdasd</div>
-            </div>
-
-            <div class="map-point project" style="top: 55%; left: 50%;">
-                <div class="tooltip">Projeto B</div>
-            </div>
-
-            <div class="map-point project" style="top: 51%; left: 42%;">
-                <div class="tooltip">Projeto C</div>
-            </div>
+    <section class="video-section">
+        <div class="video-container">
+            <video controls autoplay muted loop playsinline>
+                <source src="~/img/Home/video_onda2.mp4" type="video/mp4" />
+                Seu navegador não suporta a reprodução de vídeo.
+            </video>
         </div>
-    </div>
-</section>
-
-<section class="video-section">
-    <div class="video-container">
-        <video controls autoplay muted loop playsinline>
-            <source src="~/img/Home/video_onda2.mp4" type="video/mp4" />
-            Seu navegador não suporta a reprodução de vídeo.
-        </video>
-    </div>
-</section>
+    </section>
 </div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Script do mapa -->
+<script>
+    // Inicializa o mapa centrado nos EUA
+    var map = L.map('us-map').setView([33.5, -84], 5); // latitude, longitude, zoom
+
+    // Camada base (OpenStreetMap)
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+        const markers = [
+      { lat: 29.7604, lng: -95.3698, title: "Houston, TX" },
+      { lat: 30.0802, lng: -94.1266, title: "Beaumont, TX" },                
+      { lat: 30.4333, lng: -87.2404, title: "Pensacola, FL" },               
+      { lat: 30.4550, lng: -84.2533, title: "Tallahassee, FL" },             
+      { lat: 28.5383, lng: -81.3792, title: "Orlando, FL" },
+      { lat: 27.9506, lng: -82.4526, title: "Tampa, FL" },                   
+      { lat: 25.7617, lng: -80.1918, title: "Miami, FL" },
+      { lat: 26.1394, lng: -80.1336, title: "Fort Lauderdale, FL" },         
+      { lat: 26.7097, lng: -80.0642, title: "West Palm Beach, FL" },         
+      { lat: 30.1624, lng: -85.6589, title: "Panama City, FL" },
+      { lat: 30.4109, lng: -86.9123, title: "Navarre, FL" },
+      { lat: 30.6914, lng: -88.2428, title: "Mobile, AL" },
+      { lat: 30.3960, lng: -88.8853, title: "Biloxi, MS" },                  
+      { lat: 29.9511, lng: -90.0715, title: "New Orleans, LA" },             
+      { lat: 30.2167, lng: -92.0333, title: "Lafayette, LA" },               
+      { lat: 32.1275, lng: -81.2019, title: "Savannah, GA" },
+      { lat: 32.7765, lng: -79.9311, title: "Charleston, SC" },
+      { lat: 36.8529, lng: -75.9780, title: "Virginia Beach, VA" },
+      { lat: 38.9072, lng: -77.0369, title: "Washington, DC" },
+      { lat: 39.2904, lng: -76.6122, title: "Baltimore, MD" },
+      { lat: 39.9526, lng: -75.1652, title: "Philadelphia, PA" },
+      { lat: 40.7128, lng: -74.0060, title: "New York, NY" },
+      { lat: 42.3601, lng: -71.0589, title: "Boston, MA" },
+      { lat: 43.1566, lng: -77.6088, title: "Rochester, NY" }
+    ];
+
+    // Adiciona os marcadores no mapa
+    markers.forEach(m => {
+        L.marker([m.lat, m.lng]).addTo(map);
+    });
+</script>
