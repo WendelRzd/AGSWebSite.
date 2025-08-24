@@ -1,63 +1,77 @@
 ﻿.textleader {
     font-size: 1.2rem;
-    font-weight: bold;
     color: #333;
-    margin-bottom: 20px;
-    padding: 0 8rem;
+    padding: 1rem 3rem;
 }
+
+    .textleader h3 {
+        color: #00569C;
+        font-weight: 700;
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
 
 .img-card {
     position: relative;
     overflow: hidden;
     cursor: pointer;
     border-radius: 8px;
-    width: 250px; /* largura fixa */
-    height: 300px; /* altura fixa */
-    margin: 10px;
+    width: 330px; /* aumentado */
+    height: 480px; /* proporcional */
+    margin: -10px;
 }
 
-  /* Imagem cobrindo todo container */
-  .img-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s ease;
-  }
+    /* Imagem preenchendo o card */
+    .img-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.3s ease;
+    }
 
-  /* Zoom sutil ao passar mouse */
-  .img-card:hover img {
-    transform: scale(1.05);
-  }
+    /* Zoom suave ao hover */
+    .img-card:hover img {
+        transform: scale(1.05);
+    }
 
-  /* Nome com fundo semitransparente no centro */
-  .img-caption {
+/* Nome na parte inferior da imagem */
+.img-caption {
     position: absolute;
     bottom: 0;
     width: 100%;
-    background: rgba(0,0,0,0.5); /* preto 50% opaco */
+    background: rgba(0,0,0,0.5);
     color: #fff;
     font-weight: 700;
     font-size: 1.1rem;
     text-align: center;
     padding: 10px 0;
     user-select: none;
-  }
+}
+
 
 /* ================= modais =============== */
 
 /* =================== Modais =================== */
 
+/* Modal Dialog com largura aumentada */
+.modal-dialog.custom-modal-dialog {
+    max-width: 1200px; /* Largura aumentada */
+    width: 100%;
+    margin: auto;
+}
+
+/* Container do modal */
 .custom-modal {
     position: relative;
     border-radius: 10px;
     overflow: hidden;
-    padding: 3rem;
+    padding: 2rem; /* reduzido para melhor visual em largura maior */
     background-color: #fff;
     box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
-    max-width: 900px;
 }
 
+/* Corpo do modal */
 .modal-body {
     display: flex;
     flex-direction: row;
@@ -65,9 +79,10 @@
     gap: 2rem;
 }
 
+/* Card com imagem */
 .profile-card .img-wrapper {
     position: relative;
-    width: 220px;
+    width: 320px;
     border-radius: 8px;
     overflow: hidden;
 }
@@ -78,6 +93,7 @@
     display: block;
 }
 
+/* Nome sobre a imagem */
 .name-overlay {
     position: absolute;
     bottom: 0;
@@ -89,6 +105,7 @@
     text-align: center;
 }
 
+/* Texto à direita */
 .info {
     flex: 1;
     text-align: left;
@@ -100,6 +117,7 @@
     margin-bottom: 1rem;
 }
 
+/* Botão de fechar personalizado */
 .custom-close {
     position: absolute;
     top: 10px;
@@ -125,22 +143,41 @@
         background-color: darkred;
     }
 
-/* ============ Responsivo ============ */
+
 @media (max-width: 768px) {
     .modal-body {
         flex-direction: column;
-        padding: 1.5rem !important;
         align-items: center;
-        text-align: center;
+        padding: 1rem;
     }
 
-    .profile-card {
-        margin-bottom: 1.5rem;
-        display: flex;
-        justify-content: center;
+    .profile-card .img-wrapper {
+        width: 100%;
+        height: auto;
+        max-width: 300px; /* tamanho máximo da imagem */
+    }
+
+    .profile-card img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
     }
 
     .info {
-        text-align: center;
+        width: 100%;
+        padding-top: 1rem;
+        text-align: left;
+    }
+
+    .custom-modal {
+        padding: 1rem;
+    }
+
+    .custom-close {
+        top: 8px;
+        right: 8px;
+        font-size: 24px;
+        width: 28px;
+        height: 28px;
     }
 }

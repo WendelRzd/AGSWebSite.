@@ -64,18 +64,22 @@ html, body {
 
 .text-overlay {
     position: absolute;
-    bottom: 20px;
+    top: 50%;
     left: 20px;
+    transform: translateY(-50%);
     text-align: left;
     padding: 1rem;
     border-radius: 8px;
     color: white;
     z-index: 2;
+    font-size: 2.75rem !important;
     /* Animação */
     opacity: 0;
     animation: fadeInUp 1s ease forwards;
-    animation-delay: 0.5s; /* atraso opcional */
+    animation-delay: 0.5s;
 }
+
+
 
 .bloco2 {
     text-align: center;

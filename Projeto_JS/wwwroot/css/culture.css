@@ -2,7 +2,7 @@
 .culture-section {
     font-family: 'mont', sans-serif;
     line-height: 1.7;
-    color: #333;
+    color: #002a5c;
 }
 
     /* TITLES */
@@ -55,15 +55,15 @@
 
     /* Caixa interna com destaque */
     .sidebar-info .inner-box {
-        background-color: #ea9612; /* azul AGS */
+        background-color: #002a5c; /* azul AGS */
         color: white;
-        border-radius: 40px;
+        border-radius: 5px;
         padding: 2rem;
     }
 
         .sidebar-info .inner-box h5 {
             font-size: 1.2rem;
-            color: #034863; /* azul AGS */
+            color: #ff6a00; /* azul AGS */
             font-weight: bold;
         }
 

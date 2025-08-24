@@ -112,7 +112,7 @@ html, body {
 
 /* Logo */
 .footer-logo img {
-    max-width: 280px;
+    max-width: 150px;
     height: auto;
 }
 
@@ -130,20 +130,39 @@ html, body {
     gap: 6px;
 }
 
+    /* Título */
     .footer-column h4 {
         font-weight: bold;
         margin-bottom: 6px;
     }
 
+    /* Links em linha */
+    .footer-column .social-links {
+        display: flex;
+        gap: 10px; /* Espaço entre ícones */
+    }
+
+    /* Estilo dos links */
     .footer-column a {
         color: #ccc;
         text-decoration: none;
         font-size: 14px;
+        background: none; /* Remove fundo azul */
+        outline: none;
     }
 
+        /* Hover */
         .footer-column a:hover {
             color: #fff;
+            background: none; /* Garante sem fundo */
+            cursor: pointer;
         }
+
+/* Ícones */
+.social-icon {
+    width: 24px;
+    height: 24px;
+}
 
 .social-btn {
     display: inline-block;
