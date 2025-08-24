@@ -17,6 +17,9 @@
 @section Scripts {
     <script>
         document.addEventListener("DOMContentLoaded", () => {
+            // Roda efeito no carregamento inicial da página
+            typeWriterEffect('typing-text');
+
             const navLinks = document.querySelectorAll('.about-nav-link');
             const imgSection = document.getElementById('aboutImg');
             const textSection = document.getElementById('aboutText');
@@ -41,7 +44,7 @@
                             .then(html => {
                                 imgSection.innerHTML = html;
                                 imgSection.classList.remove('fade-out');
-                                window.dispatchEvent(new Event('resize'));
+                                window.dispatchEvent(new Event('resize'));                            
                             });
 
                         fetch(`/About/LoadSection?section=${section}&part=text`)
@@ -50,6 +53,9 @@
                                 textSection.innerHTML = html;
                                 textSection.classList.remove('fade-out');
                                 window.dispatchEvent(new Event('resize'));
+
+                                // Chama a função de digitação para o texto carregado dinamicamente
+                                typeWriterEffect('typing-text');
                             });
                     }, 400); // duração do fade
                 });
@@ -57,3 +63,4 @@
         });
     </script>
 }
+

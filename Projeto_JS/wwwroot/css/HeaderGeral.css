@@ -3,19 +3,23 @@
 .text-overlay {
     position: absolute;
     top: 50%;
-    left: 20px;
+    left: 5%;
     transform: translateY(-50%);
     text-align: left;
     padding: 1rem;
     border-radius: 8px;
     color: white;
     z-index: 2;
-    font-size: 2.75rem !important;
-    /* Animação */
-    opacity: 0;
-    animation: fadeInUp 1s ease forwards;
-    animation-delay: 0.5s;
+    line-height: 1.1;
+    max-width: 90%;
+    white-space: nowrap; /* evita quebra de linha se quiser */
+    opacity: 1 !important;
+    animation: none !important;
 }
+    .text-overlay h1 {
+        font-size: 4rem !important;
+        line-height: 0;
+    }
 
 .heroCulture,
 .heroLeadership,
